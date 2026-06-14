@@ -1,0 +1,854 @@
+FileName,Time Recorded,Overall Task,Tool bounding box
+MS04-20200213-183752_0000.jpg,0.0,nothing,"[{'class': 'ultrasound', 'xmin': '0', 'ymin': '1', 'xmax': '55', 'ymax': '286'}]"
+MS04-20200213-183752_0001.jpg,0.22,nothing,[]
+MS04-20200213-183752_0002.jpg,0.68,nothing,[]
+MS04-20200213-183752_0003.jpg,0.9,nothing,[]
+MS04-20200213-183752_0004.jpg,1.12,Cross-section,[]
+MS04-20200213-183752_0005.jpg,1.37,Cross-section,[]
+MS04-20200213-183752_0006.jpg,1.59,Cross-section,[]
+MS04-20200213-183752_0007.jpg,1.9,Cross-section,[]
+MS04-20200213-183752_0008.jpg,2.1,Cross-section,[]
+MS04-20200213-183752_0009.jpg,2.31,Cross-section,[]
+MS04-20200213-183752_0010.jpg,2.61,Cross-section,[]
+MS04-20200213-183752_0011.jpg,2.83,Cross-section,[]
+MS04-20200213-183752_0012.jpg,3.06,Cross-section,[]
+MS04-20200213-183752_0013.jpg,3.29,Cross-section,[]
+MS04-20200213-183752_0014.jpg,3.5,Cross-section,[]
+MS04-20200213-183752_0015.jpg,3.73,Cross-section,[]
+MS04-20200213-183752_0016.jpg,3.93,Cross-section,[]
+MS04-20200213-183752_0017.jpg,4.14,Cross-section,[]
+MS04-20200213-183752_0018.jpg,4.37,Cross-section,[]
+MS04-20200213-183752_0019.jpg,4.59,Cross-section,[]
+MS04-20200213-183752_0020.jpg,4.8,Cross-section,[]
+MS04-20200213-183752_0021.jpg,5.01,Cross-section,[]
+MS04-20200213-183752_0022.jpg,5.22,Cross-section,[]
+MS04-20200213-183752_0023.jpg,5.45,Cross-section,[]
+MS04-20200213-183752_0024.jpg,5.71,Cross-section,[]
+MS04-20200213-183752_0025.jpg,5.94,Cross-section,[]
+MS04-20200213-183752_0026.jpg,6.18,Cross-section,[]
+MS04-20200213-183752_0027.jpg,6.42,Cross-section,[]
+MS04-20200213-183752_0028.jpg,6.64,Cross-section,[]
+MS04-20200213-183752_0029.jpg,6.87,Cross-section,[]
+MS04-20200213-183752_0030.jpg,7.07,Cross-section,[]
+MS04-20200213-183752_0031.jpg,7.28,Cross-section,[]
+MS04-20200213-183752_0032.jpg,7.51,Cross-section,[]
+MS04-20200213-183752_0033.jpg,7.8,Cross-section,[]
+MS04-20200213-183752_0034.jpg,8.01,Cross-section,[]
+MS04-20200213-183752_0035.jpg,8.24,Cross-section,[]
+MS04-20200213-183752_0036.jpg,8.47,Cross-section,[]
+MS04-20200213-183752_0037.jpg,8.68,Cross-section,[]
+MS04-20200213-183752_0038.jpg,8.89,Cross-section,[]
+MS04-20200213-183752_0039.jpg,9.11,Cross-section,[]
+MS04-20200213-183752_0040.jpg,9.41,Cross-section,[]
+MS04-20200213-183752_0041.jpg,9.72,Cross-section,[]
+MS04-20200213-183752_0042.jpg,9.97,Cross-section,[]
+MS04-20200213-183752_0043.jpg,10.18,Cross-section,[]
+MS04-20200213-183752_0044.jpg,10.38,Cross-section,[]
+MS04-20200213-183752_0045.jpg,10.59,Cross-section,[]
+MS04-20200213-183752_0046.jpg,10.83,Cross-section,[]
+MS04-20200213-183752_0047.jpg,11.07,Cross-section,[]
+MS04-20200213-183752_0048.jpg,11.31,Cross-section,[]
+MS04-20200213-183752_0049.jpg,11.61,anesthetic,"[{'class': 'anesthetic', 'xmin': '300', 'ymin': '0', 'xmax': '544', 'ymax': '117'}]"
+MS04-20200213-183752_0050.jpg,11.81,anesthetic,"[{'class': 'anesthetic', 'xmin': '205', 'ymin': '37', 'xmax': '431', 'ymax': '142'}]"
+MS04-20200213-183752_0051.jpg,12.02,anesthetic,"[{'class': 'anesthetic', 'xmin': '164', 'ymin': '89', 'xmax': '371', 'ymax': '151'}]"
+MS04-20200213-183752_0052.jpg,12.23,anesthetic,"[{'class': 'anesthetic', 'xmin': '166', 'ymin': '94', 'xmax': '343', 'ymax': '148'}]"
+MS04-20200213-183752_0053.jpg,12.45,anesthetic,"[{'class': 'anesthetic', 'xmin': '146', 'ymin': '81', 'xmax': '294', 'ymax': '136'}]"
+MS04-20200213-183752_0054.jpg,12.67,anesthetic,"[{'class': 'anesthetic', 'xmin': '44', 'ymin': '64', 'xmax': '228', 'ymax': '138'}]"
+MS04-20200213-183752_0055.jpg,12.89,anesthetic,"[{'class': 'anesthetic', 'xmin': '27', 'ymin': '71', 'xmax': '181', 'ymax': '139'}]"
+MS04-20200213-183752_0056.jpg,13.11,anesthetic,"[{'class': 'anesthetic', 'xmin': '11', 'ymin': '87', 'xmax': '163', 'ymax': '163'}]"
+MS04-20200213-183752_0057.jpg,13.32,anesthetic,"[{'class': 'anesthetic', 'xmin': '9', 'ymin': '89', 'xmax': '152', 'ymax': '158'}]"
+MS04-20200213-183752_0058.jpg,13.55,anesthetic,"[{'class': 'anesthetic', 'xmin': '12', 'ymin': '89', 'xmax': '142', 'ymax': '159'}]"
+MS04-20200213-183752_0059.jpg,13.76,anesthetic,"[{'class': 'anesthetic', 'xmin': '12', 'ymin': '91', 'xmax': '154', 'ymax': '160'}]"
+MS04-20200213-183752_0060.jpg,13.96,anesthetic,"[{'class': 'anesthetic', 'xmin': '14', 'ymin': '87', 'xmax': '154', 'ymax': '156'}]"
+MS04-20200213-183752_0061.jpg,14.19,anesthetic,"[{'class': 'anesthetic', 'xmin': '14', 'ymin': '89', 'xmax': '156', 'ymax': '154'}]"
+MS04-20200213-183752_0062.jpg,14.41,anesthetic,"[{'class': 'anesthetic', 'xmin': '12', 'ymin': '94', 'xmax': '169', 'ymax': '175'}]"
+MS04-20200213-183752_0063.jpg,14.63,anesthetic,"[{'class': 'anesthetic', 'xmin': '26', 'ymin': '94', 'xmax': '186', 'ymax': '178'}]"
+MS04-20200213-183752_0064.jpg,14.87,anesthetic,"[{'class': 'anesthetic', 'xmin': '26', 'ymin': '92', 'xmax': '186', 'ymax': '173'}]"
+MS04-20200213-183752_0065.jpg,15.07,anesthetic,"[{'class': 'anesthetic', 'xmin': '16', 'ymin': '93', 'xmax': '173', 'ymax': '173'}]"
+MS04-20200213-183752_0066.jpg,15.29,anesthetic,"[{'class': 'anesthetic', 'xmin': '11', 'ymin': '94', 'xmax': '169', 'ymax': '173'}]"
+MS04-20200213-183752_0067.jpg,15.5,anesthetic,"[{'class': 'anesthetic', 'xmin': '15', 'ymin': '92', 'xmax': '157', 'ymax': '160'}]"
+MS04-20200213-183752_0068.jpg,15.72,anesthetic,"[{'class': 'anesthetic', 'xmin': '25', 'ymin': '86', 'xmax': '179', 'ymax': '160'}]"
+MS04-20200213-183752_0069.jpg,15.94,anesthetic,"[{'class': 'anesthetic', 'xmin': '22', 'ymin': '68', 'xmax': '209', 'ymax': '161'}]"
+MS04-20200213-183752_0070.jpg,16.19,anesthetic,"[{'class': 'anesthetic', 'xmin': '13', 'ymin': '59', 'xmax': '212', 'ymax': '169'}]"
+MS04-20200213-183752_0071.jpg,16.42,anesthetic,"[{'class': 'anesthetic', 'xmin': '7', 'ymin': '51', 'xmax': '239', 'ymax': '167'}]"
+MS04-20200213-183752_0072.jpg,16.65,anesthetic,"[{'class': 'anesthetic', 'xmin': '6', 'ymin': '44', 'xmax': '257', 'ymax': '170'}]"
+MS04-20200213-183752_0073.jpg,16.86,anesthetic,"[{'class': 'anesthetic', 'xmin': '5', 'ymin': '53', 'xmax': '237', 'ymax': '177'}]"
+MS04-20200213-183752_0074.jpg,17.09,anesthetic,"[{'class': 'anesthetic', 'xmin': '1', 'ymin': '44', 'xmax': '255', 'ymax': '177'}]"
+MS04-20200213-183752_0075.jpg,17.32,anesthetic,"[{'class': 'anesthetic', 'xmin': '0', 'ymin': '44', 'xmax': '254', 'ymax': '176'}]"
+MS04-20200213-183752_0076.jpg,17.55,anesthetic,"[{'class': 'anesthetic', 'xmin': '1', 'ymin': '45', 'xmax': '251', 'ymax': '176'}]"
+MS04-20200213-183752_0077.jpg,17.77,anesthetic,"[{'class': 'anesthetic', 'xmin': '2', 'ymin': '44', 'xmax': '254', 'ymax': '171'}]"
+MS04-20200213-183752_0078.jpg,17.99,anesthetic,"[{'class': 'anesthetic', 'xmin': '1', 'ymin': '55', 'xmax': '231', 'ymax': '175'}]"
+MS04-20200213-183752_0079.jpg,18.2,anesthetic,"[{'class': 'anesthetic', 'xmin': '4', 'ymin': '48', 'xmax': '236', 'ymax': '163'}]"
+MS04-20200213-183752_0080.jpg,18.42,anesthetic,"[{'class': 'anesthetic', 'xmin': '27', 'ymin': '29', 'xmax': '281', 'ymax': '157'}]"
+MS04-20200213-183752_0081.jpg,18.75,anesthetic,"[{'class': 'anesthetic', 'xmin': '111', 'ymin': '25', 'xmax': '341', 'ymax': '104'}]"
+MS04-20200213-183752_0082.jpg,18.96,Cross-section,[]
+MS04-20200213-183752_0083.jpg,19.21,Cross-section,[]
+MS04-20200213-183752_0084.jpg,19.42,Cross-section,[]
+MS04-20200213-183752_0085.jpg,19.63,Cross-section,[]
+MS04-20200213-183752_0086.jpg,19.96,Cross-section,[]
+MS04-20200213-183752_0087.jpg,20.17,Cross-section,[]
+MS04-20200213-183752_0088.jpg,20.39,Cross-section,[]
+MS04-20200213-183752_0089.jpg,20.71,Cross-section,[]
+MS04-20200213-183752_0090.jpg,20.94,Cross-section,[]
+MS04-20200213-183752_0091.jpg,21.16,Cross-section,[]
+MS04-20200213-183752_0092.jpg,21.4,Cross-section,[]
+MS04-20200213-183752_0093.jpg,21.62,Cross-section,[]
+MS04-20200213-183752_0094.jpg,21.83,Cross-section,[]
+MS04-20200213-183752_0095.jpg,22.06,Cross-section,[]
+MS04-20200213-183752_0096.jpg,22.27,Cross-section,[]
+MS04-20200213-183752_0097.jpg,22.5,Cross-section,[]
+MS04-20200213-183752_0098.jpg,22.71,Cross-section,[]
+MS04-20200213-183752_0099.jpg,23.02,Cross-section,[]
+MS04-20200213-183752_0100.jpg,23.26,Cross-section,[]
+MS04-20200213-183752_0101.jpg,23.52,Cross-section,[]
+MS04-20200213-183752_0102.jpg,23.73,Cross-section,[]
+MS04-20200213-183752_0103.jpg,23.94,Cross-section,[]
+MS04-20200213-183752_0104.jpg,24.18,Cross-section,[]
+MS04-20200213-183752_0105.jpg,24.49,Cross-section,[]
+MS04-20200213-183752_0106.jpg,24.69,Cross-section,[]
+MS04-20200213-183752_0107.jpg,25.02,Cross-section,[]
+MS04-20200213-183752_0108.jpg,25.33,Cross-section,[]
+MS04-20200213-183752_0109.jpg,25.57,Cross-section,[]
+MS04-20200213-183752_0110.jpg,25.79,Cross-section,[]
+MS04-20200213-183752_0111.jpg,26.01,Cross-section,[]
+MS04-20200213-183752_0112.jpg,26.23,Cross-section,[]
+MS04-20200213-183752_0113.jpg,26.53,Cross-section,[]
+MS04-20200213-183752_0114.jpg,26.76,Cross-section,[]
+MS04-20200213-183752_0115.jpg,27.06,Cross-section,[]
+MS04-20200213-183752_0116.jpg,27.27,Cross-section,[]
+MS04-20200213-183752_0117.jpg,27.52,Cross-section,[]
+MS04-20200213-183752_0118.jpg,27.75,Cross-section,[]
+MS04-20200213-183752_0119.jpg,27.97,Cross-section,[]
+MS04-20200213-183752_0120.jpg,28.19,Cross-section,[]
+MS04-20200213-183752_0121.jpg,28.42,Cross-section,[]
+MS04-20200213-183752_0122.jpg,28.63,Cross-section,[]
+MS04-20200213-183752_0123.jpg,28.87,insert_needle,"[{'class': 'syringe', 'xmin': '458', 'ymin': '0', 'xmax': '556', 'ymax': '48'}]"
+MS04-20200213-183752_0124.jpg,29.09,insert_needle,"[{'class': 'syringe', 'xmin': '438', 'ymin': '0', 'xmax': '546', 'ymax': '54'}]"
+MS04-20200213-183752_0125.jpg,29.39,insert_needle,"[{'class': 'syringe', 'xmin': '431', 'ymin': '15', 'xmax': '556', 'ymax': '74'}]"
+MS04-20200213-183752_0126.jpg,29.6,insert_needle,"[{'class': 'syringe', 'xmin': '436', 'ymin': '19', 'xmax': '554', 'ymax': '85'}]"
+MS04-20200213-183752_0127.jpg,29.83,insert_needle,"[{'class': 'syringe', 'xmin': '438', 'ymin': '22', 'xmax': '552', 'ymax': '91'}]"
+MS04-20200213-183752_0128.jpg,30.16,insert_needle,"[{'class': 'syringe', 'xmin': '425', 'ymin': '28', 'xmax': '552', 'ymax': '98'}]"
+MS04-20200213-183752_0129.jpg,30.37,insert_needle,"[{'class': 'syringe', 'xmin': '412', 'ymin': '12', 'xmax': '537', 'ymax': '111'}]"
+MS04-20200213-183752_0130.jpg,30.59,insert_needle,"[{'class': 'syringe', 'xmin': '357', 'ymin': '1', 'xmax': '487', 'ymax': '88'}]"
+MS04-20200213-183752_0131.jpg,30.83,insert_needle,"[{'class': 'syringe', 'xmin': '303', 'ymin': '1', 'xmax': '439', 'ymax': '67'}]"
+MS04-20200213-183752_0132.jpg,31.05,insert_needle,"[{'class': 'syringe', 'xmin': '247', 'ymin': '2', 'xmax': '375', 'ymax': '60'}]"
+MS04-20200213-183752_0133.jpg,31.27,insert_needle,"[{'class': 'syringe', 'xmin': '198', 'ymin': '0', 'xmax': '336', 'ymax': '73'}]"
+MS04-20200213-183752_0134.jpg,31.48,insert_needle,"[{'class': 'syringe', 'xmin': '181', 'ymin': '0', 'xmax': '315', 'ymax': '81'}]"
+MS04-20200213-183752_0135.jpg,31.74,insert_needle,"[{'class': 'syringe', 'xmin': '167', 'ymin': '0', 'xmax': '372', 'ymax': '91'}]"
+MS04-20200213-183752_0136.jpg,31.96,insert_needle,"[{'class': 'syringe', 'xmin': '158', 'ymin': '0', 'xmax': '364', 'ymax': '100'}]"
+MS04-20200213-183752_0137.jpg,32.29,insert_needle,"[{'class': 'syringe', 'xmin': '152', 'ymin': '0', 'xmax': '352', 'ymax': '99'}]"
+MS04-20200213-183752_0138.jpg,32.49,insert_needle,"[{'class': 'syringe', 'xmin': '152', 'ymin': '7', 'xmax': '351', 'ymax': '112'}]"
+MS04-20200213-183752_0139.jpg,32.71,insert_needle,"[{'class': 'syringe', 'xmin': '151', 'ymin': '14', 'xmax': '352', 'ymax': '114'}]"
+MS04-20200213-183752_0140.jpg,32.92,insert_needle,"[{'class': 'syringe', 'xmin': '158', 'ymin': '17', 'xmax': '354', 'ymax': '120'}]"
+MS04-20200213-183752_0141.jpg,33.14,insert_needle,"[{'class': 'syringe', 'xmin': '162', 'ymin': '22', 'xmax': '356', 'ymax': '123'}]"
+MS04-20200213-183752_0142.jpg,33.36,insert_needle,"[{'class': 'syringe', 'xmin': '165', 'ymin': '16', 'xmax': '357', 'ymax': '121'}]"
+MS04-20200213-183752_0143.jpg,33.59,insert_needle,"[{'class': 'syringe', 'xmin': '217', 'ymin': '13', 'xmax': '424', 'ymax': '102'}]"
+MS04-20200213-183752_0144.jpg,33.8,insert_needle,"[{'class': 'syringe', 'xmin': '246', 'ymin': '21', 'xmax': '443', 'ymax': '107'}]"
+MS04-20200213-183752_0145.jpg,34.01,insert_needle,"[{'class': 'syringe', 'xmin': '248', 'ymin': '9', 'xmax': '473', 'ymax': '94'}]"
+MS04-20200213-183752_0146.jpg,34.23,insert_needle,"[{'class': 'syringe', 'xmin': '239', 'ymin': '15', 'xmax': '462', 'ymax': '99'}]"
+MS04-20200213-183752_0147.jpg,34.44,insert_needle,"[{'class': 'syringe', 'xmin': '230', 'ymin': '12', 'xmax': '410', 'ymax': '108'}]"
+MS04-20200213-183752_0148.jpg,34.68,insert_needle,"[{'class': 'syringe', 'xmin': '220', 'ymin': '27', 'xmax': '416', 'ymax': '121'}]"
+MS04-20200213-183752_0149.jpg,34.91,insert_needle,"[{'class': 'syringe', 'xmin': '182', 'ymin': '20', 'xmax': '376', 'ymax': '111'}]"
+MS04-20200213-183752_0150.jpg,35.15,insert_needle,"[{'class': 'syringe', 'xmin': '166', 'ymin': '20', 'xmax': '355', 'ymax': '117'}]"
+MS04-20200213-183752_0151.jpg,35.38,insert_needle,"[{'class': 'syringe', 'xmin': '164', 'ymin': '23', 'xmax': '345', 'ymax': '121'}]"
+MS04-20200213-183752_0152.jpg,35.59,insert_needle,"[{'class': 'syringe', 'xmin': '156', 'ymin': '23', 'xmax': '345', 'ymax': '121'}]"
+MS04-20200213-183752_0153.jpg,36.02,insert_needle,"[{'class': 'syringe', 'xmin': '328', 'ymin': '39', 'xmax': '534', 'ymax': '92'}]"
+MS04-20200213-183752_0154.jpg,36.23,insert_needle,"[{'class': 'syringe', 'xmin': '346', 'ymin': '41', 'xmax': '540', 'ymax': '101'}]"
+MS04-20200213-183752_0155.jpg,36.45,insert_needle,"[{'class': 'syringe', 'xmin': '352', 'ymin': '58', 'xmax': '542', 'ymax': '118'}]"
+MS04-20200213-183752_0156.jpg,36.68,insert_needle,"[{'class': 'syringe', 'xmin': '332', 'ymin': '62', 'xmax': '532', 'ymax': '107'}]"
+MS04-20200213-183752_0157.jpg,36.89,insert_needle,"[{'class': 'syringe', 'xmin': '351', 'ymin': '47', 'xmax': '541', 'ymax': '93'}]"
+MS04-20200213-183752_0158.jpg,37.1,insert_needle,"[{'class': 'syringe', 'xmin': '375', 'ymin': '56', 'xmax': '559', 'ymax': '103'}]"
+MS04-20200213-183752_0159.jpg,37.33,insert_needle,"[{'class': 'syringe', 'xmin': '383', 'ymin': '76', 'xmax': '561', 'ymax': '117'}]"
+MS04-20200213-183752_0160.jpg,37.53,insert_needle,"[{'class': 'syringe', 'xmin': '395', 'ymin': '80', 'xmax': '554', 'ymax': '120'}]"
+MS04-20200213-183752_0161.jpg,37.74,insert_needle,"[{'class': 'syringe', 'xmin': '383', 'ymin': '77', 'xmax': '530', 'ymax': '124'}]"
+MS04-20200213-183752_0162.jpg,37.96,insert_needle,"[{'class': 'syringe', 'xmin': '354', 'ymin': '57', 'xmax': '512', 'ymax': '120'}]"
+MS04-20200213-183752_0163.jpg,38.27,insert_needle,"[{'class': 'syringe', 'xmin': '314', 'ymin': '37', 'xmax': '475', 'ymax': '109'}]"
+MS04-20200213-183752_0164.jpg,38.52,insert_needle,"[{'class': 'syringe', 'xmin': '249', 'ymin': '15', 'xmax': '413', 'ymax': '94'}]"
+MS04-20200213-183752_0165.jpg,38.74,insert_needle,"[{'class': 'syringe', 'xmin': '211', 'ymin': '6', 'xmax': '390', 'ymax': '92'}]"
+MS04-20200213-183752_0166.jpg,38.97,insert_needle,"[{'class': 'syringe', 'xmin': '197', 'ymin': '11', 'xmax': '380', 'ymax': '96'}]"
+MS04-20200213-183752_0167.jpg,39.18,insert_needle,"[{'class': 'syringe', 'xmin': '195', 'ymin': '2', 'xmax': '408', 'ymax': '103'}]"
+MS04-20200213-183752_0168.jpg,39.38,insert_needle,"[{'class': 'syringe', 'xmin': '181', 'ymin': '7', 'xmax': '383', 'ymax': '115'}]"
+MS04-20200213-183752_0169.jpg,39.62,insert_needle,"[{'class': 'syringe', 'xmin': '182', 'ymin': '14', 'xmax': '357', 'ymax': '114'}]"
+MS04-20200213-183752_0170.jpg,39.84,insert_needle,"[{'class': 'syringe', 'xmin': '182', 'ymin': '13', 'xmax': '354', 'ymax': '107'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '28', 'xmax': '20', 'ymax': '232'}]"
+MS04-20200213-183752_0171.jpg,40.19,insert_needle,"[{'class': 'syringe', 'xmin': '186', 'ymin': '3', 'xmax': '353', 'ymax': '100'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '22', 'xmax': '17', 'ymax': '226'}]"
+MS04-20200213-183752_0172.jpg,40.4,insert_needle,"[{'class': 'syringe', 'xmin': '188', 'ymin': '3', 'xmax': '352', 'ymax': '99'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '27', 'xmax': '20', 'ymax': '226'}]"
+MS04-20200213-183752_0173.jpg,40.64,insert_needle,"[{'class': 'syringe', 'xmin': '184', 'ymin': '2', 'xmax': '344', 'ymax': '96'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '27', 'xmax': '22', 'ymax': '229'}]"
+MS04-20200213-183752_0174.jpg,40.88,insert_needle,"[{'class': 'syringe', 'xmin': '180', 'ymin': '1', 'xmax': '345', 'ymax': '98'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '20', 'xmax': '22', 'ymax': '229'}]"
+MS04-20200213-183752_0175.jpg,41.09,insert_needle,"[{'class': 'syringe', 'xmin': '176', 'ymin': '1', 'xmax': '340', 'ymax': '100'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '21', 'xmax': '25', 'ymax': '227'}]"
+MS04-20200213-183752_0176.jpg,41.41,insert_needle,"[{'class': 'syringe', 'xmin': '170', 'ymin': '1', 'xmax': '335', 'ymax': '105'}, {'class': 'ultrasound', 'xmin': '2', 'ymin': '24', 'xmax': '26', 'ymax': '225'}]"
+MS04-20200213-183752_0177.jpg,41.61,insert_needle,"[{'class': 'syringe', 'xmin': '165', 'ymin': '0', 'xmax': '311', 'ymax': '100'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '20', 'xmax': '25', 'ymax': '225'}]"
+MS04-20200213-183752_0178.jpg,41.82,insert_needle,"[{'class': 'syringe', 'xmin': '161', 'ymin': '2', 'xmax': '300', 'ymax': '99'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '20', 'xmax': '27', 'ymax': '226'}]"
+MS04-20200213-183752_0179.jpg,42.02,insert_needle,"[{'class': 'syringe', 'xmin': '158', 'ymin': '0', 'xmax': '293', 'ymax': '98'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '18', 'xmax': '24', 'ymax': '219'}]"
+MS04-20200213-183752_0180.jpg,42.24,insert_needle,"[{'class': 'syringe', 'xmin': '154', 'ymin': '0', 'xmax': '298', 'ymax': '97'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '18', 'xmax': '23', 'ymax': '223'}]"
+MS04-20200213-183752_0181.jpg,42.46,insert_needle,"[{'class': 'syringe', 'xmin': '150', 'ymin': '0', 'xmax': '304', 'ymax': '102'}, {'class': 'ultrasound', 'xmin': '-1', 'ymin': '20', 'xmax': '23', 'ymax': '225'}]"
+MS04-20200213-183752_0182.jpg,42.69,insert_needle,"[{'class': 'syringe', 'xmin': '151', 'ymin': '7', 'xmax': '305', 'ymax': '108'}, {'class': 'ultrasound', 'xmin': '-1', 'ymin': '23', 'xmax': '23', 'ymax': '225'}]"
+MS04-20200213-183752_0183.jpg,42.9,insert_needle,"[{'class': 'syringe', 'xmin': '151', 'ymin': '3', 'xmax': '309', 'ymax': '110'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '23', 'xmax': '23', 'ymax': '227'}]"
+MS04-20200213-183752_0184.jpg,43.12,insert_needle,"[{'class': 'syringe', 'xmin': '149', 'ymin': '8', 'xmax': '307', 'ymax': '110'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '21', 'xmax': '21', 'ymax': '227'}]"
+MS04-20200213-183752_0185.jpg,43.33,insert_needle,"[{'class': 'syringe', 'xmin': '146', 'ymin': '8', 'xmax': '295', 'ymax': '113'}, {'class': 'ultrasound', 'xmin': '2', 'ymin': '22', 'xmax': '21', 'ymax': '223'}]"
+MS04-20200213-183752_0186.jpg,43.53,insert_needle,"[{'class': 'syringe', 'xmin': '141', 'ymin': '7', 'xmax': '300', 'ymax': '115'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '23', 'xmax': '19', 'ymax': '224'}]"
+MS04-20200213-183752_0187.jpg,43.76,insert_needle,"[{'class': 'syringe', 'xmin': '141', 'ymin': '10', 'xmax': '305', 'ymax': '115'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '23', 'xmax': '21', 'ymax': '222'}]"
+MS04-20200213-183752_0188.jpg,43.98,insert_needle,"[{'class': 'syringe', 'xmin': '145', 'ymin': '10', 'xmax': '305', 'ymax': '120'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '23', 'xmax': '22', 'ymax': '222'}]"
+MS04-20200213-183752_0189.jpg,44.21,insert_needle,"[{'class': 'syringe', 'xmin': '137', 'ymin': '11', 'xmax': '309', 'ymax': '119'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '23', 'xmax': '22', 'ymax': '225'}]"
+MS04-20200213-183752_0190.jpg,44.42,insert_needle,"[{'class': 'syringe', 'xmin': '135', 'ymin': '11', 'xmax': '309', 'ymax': '122'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '22', 'xmax': '21', 'ymax': '225'}]"
+MS04-20200213-183752_0191.jpg,44.68,insert_needle,"[{'class': 'syringe', 'xmin': '133', 'ymin': '12', 'xmax': '305', 'ymax': '122'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '21', 'xmax': '21', 'ymax': '228'}]"
+MS04-20200213-183752_0192.jpg,44.9,insert_needle,"[{'class': 'syringe', 'xmin': '133', 'ymin': '12', 'xmax': '304', 'ymax': '125'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '20', 'xmax': '21', 'ymax': '229'}]"
+MS04-20200213-183752_0193.jpg,45.1,insert_needle,"[{'class': 'syringe', 'xmin': '132', 'ymin': '15', 'xmax': '307', 'ymax': '123'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '20', 'xmax': '21', 'ymax': '227'}]"
+MS04-20200213-183752_0194.jpg,45.31,insert_needle,"[{'class': 'syringe', 'xmin': '126', 'ymin': '16', 'xmax': '306', 'ymax': '127'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '20', 'xmax': '20', 'ymax': '227'}]"
+MS04-20200213-183752_0195.jpg,45.53,insert_needle,"[{'class': 'syringe', 'xmin': '128', 'ymin': '18', 'xmax': '302', 'ymax': '127'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '19', 'xmax': '20', 'ymax': '232'}]"
+MS04-20200213-183752_0196.jpg,45.83,insert_needle,"[{'class': 'syringe', 'xmin': '123', 'ymin': '18', 'xmax': '302', 'ymax': '127'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '19', 'xmax': '21', 'ymax': '227'}]"
+MS04-20200213-183752_0197.jpg,46.04,insert_needle,"[{'class': 'syringe', 'xmin': '122', 'ymin': '21', 'xmax': '294', 'ymax': '128'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '21', 'xmax': '22', 'ymax': '222'}]"
+MS04-20200213-183752_0198.jpg,46.28,insert_needle,"[{'class': 'syringe', 'xmin': '120', 'ymin': '21', 'xmax': '293', 'ymax': '126'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '22', 'xmax': '22', 'ymax': '225'}]"
+MS04-20200213-183752_0199.jpg,46.51,insert_needle,"[{'class': 'syringe', 'xmin': '120', 'ymin': '20', 'xmax': '294', 'ymax': '130'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '22', 'xmax': '22', 'ymax': '226'}]"
+MS04-20200213-183752_0200.jpg,46.71,insert_needle,"[{'class': 'syringe', 'xmin': '121', 'ymin': '20', 'xmax': '295', 'ymax': '132'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '20', 'xmax': '21', 'ymax': '226'}]"
+MS04-20200213-183752_0201.jpg,47.01,insert_needle,"[{'class': 'syringe', 'xmin': '117', 'ymin': '21', 'xmax': '298', 'ymax': '132'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '20', 'xmax': '21', 'ymax': '227'}]"
+MS04-20200213-183752_0202.jpg,47.23,insert_needle,"[{'class': 'syringe', 'xmin': '113', 'ymin': '21', 'xmax': '297', 'ymax': '131'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '23', 'xmax': '19', 'ymax': '227'}]"
+MS04-20200213-183752_0203.jpg,47.48,insert_needle,"[{'class': 'syringe', 'xmin': '112', 'ymin': '19', 'xmax': '297', 'ymax': '136'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '20', 'xmax': '24', 'ymax': '227'}]"
+MS04-20200213-183752_0204.jpg,47.7,insert_needle,"[{'class': 'syringe', 'xmin': '113', 'ymin': '19', 'xmax': '297', 'ymax': '131'}, {'class': 'ultrasound', 'xmin': '-1', 'ymin': '18', 'xmax': '21', 'ymax': '227'}]"
+MS04-20200213-183752_0205.jpg,47.91,insert_needle,"[{'class': 'syringe', 'xmin': '113', 'ymin': '19', 'xmax': '295', 'ymax': '132'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '19', 'xmax': '21', 'ymax': '226'}]"
+MS04-20200213-183752_0206.jpg,48.14,insert_needle,"[{'class': 'syringe', 'xmin': '113', 'ymin': '19', 'xmax': '295', 'ymax': '130'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '18', 'xmax': '21', 'ymax': '226'}]"
+MS04-20200213-183752_0207.jpg,48.34,insert_needle,"[{'class': 'syringe', 'xmin': '113', 'ymin': '15', 'xmax': '293', 'ymax': '129'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '21', 'xmax': '17', 'ymax': '222'}]"
+MS04-20200213-183752_0208.jpg,48.57,insert_needle,"[{'class': 'syringe', 'xmin': '112', 'ymin': '16', 'xmax': '294', 'ymax': '127'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '23', 'xmax': '21', 'ymax': '223'}]"
+MS04-20200213-183752_0209.jpg,48.79,insert_needle,"[{'class': 'syringe', 'xmin': '112', 'ymin': '16', 'xmax': '290', 'ymax': '128'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '20', 'xmax': '18', 'ymax': '222'}]"
+MS04-20200213-183752_0210.jpg,49.0,insert_needle,"[{'class': 'syringe', 'xmin': '111', 'ymin': '16', 'xmax': '290', 'ymax': '128'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '15', 'xmax': '18', 'ymax': '222'}]"
+MS04-20200213-183752_0211.jpg,49.24,insert_needle,"[{'class': 'syringe', 'xmin': '111', 'ymin': '15', 'xmax': '294', 'ymax': '129'}]"
+MS04-20200213-183752_0212.jpg,49.48,insert_needle,"[{'class': 'syringe', 'xmin': '111', 'ymin': '15', 'xmax': '294', 'ymax': '128'}]"
+MS04-20200213-183752_0213.jpg,49.72,insert_needle,"[{'class': 'syringe', 'xmin': '111', 'ymin': '19', 'xmax': '293', 'ymax': '131'}]"
+MS04-20200213-183752_0214.jpg,49.92,insert_needle,"[{'class': 'syringe', 'xmin': '109', 'ymin': '19', 'xmax': '293', 'ymax': '132'}]"
+MS04-20200213-183752_0215.jpg,50.13,insert_needle,"[{'class': 'syringe', 'xmin': '111', 'ymin': '23', 'xmax': '288', 'ymax': '133'}]"
+MS04-20200213-183752_0216.jpg,50.44,insert_needle,"[{'class': 'syringe', 'xmin': '112', 'ymin': '24', 'xmax': '288', 'ymax': '134'}]"
+MS04-20200213-183752_0217.jpg,50.66,insert_needle,"[{'class': 'syringe', 'xmin': '111', 'ymin': '18', 'xmax': '287', 'ymax': '134'}]"
+MS04-20200213-183752_0218.jpg,50.87,insert_needle,"[{'class': 'syringe', 'xmin': '110', 'ymin': '20', 'xmax': '287', 'ymax': '132'}]"
+MS04-20200213-183752_0219.jpg,51.09,insert_needle,"[{'class': 'syringe', 'xmin': '110', 'ymin': '19', 'xmax': '290', 'ymax': '131'}]"
+MS04-20200213-183752_0220.jpg,51.31,insert_needle,"[{'class': 'syringe', 'xmin': '109', 'ymin': '20', 'xmax': '290', 'ymax': '132'}]"
+MS04-20200213-183752_0221.jpg,51.52,insert_needle,"[{'class': 'syringe', 'xmin': '109', 'ymin': '19', 'xmax': '297', 'ymax': '132'}]"
+MS04-20200213-183752_0222.jpg,51.84,insert_needle,"[{'class': 'syringe', 'xmin': '114', 'ymin': '19', 'xmax': '296', 'ymax': '130'}]"
+MS04-20200213-183752_0223.jpg,52.05,insert_needle,"[{'class': 'syringe', 'xmin': '114', 'ymin': '19', 'xmax': '290', 'ymax': '130'}, {'class': 'ultrasound', 'xmin': '-1', 'ymin': '11', 'xmax': '19', 'ymax': '219'}]"
+MS04-20200213-183752_0224.jpg,52.28,insert_needle,"[{'class': 'syringe', 'xmin': '115', 'ymin': '20', 'xmax': '290', 'ymax': '131'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '7', 'xmax': '22', 'ymax': '220'}]"
+MS04-20200213-183752_0225.jpg,52.59,insert_needle,"[{'class': 'syringe', 'xmin': '119', 'ymin': '19', 'xmax': '299', 'ymax': '131'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '9', 'xmax': '27', 'ymax': '220'}]"
+MS04-20200213-183752_0226.jpg,52.84,insert_needle,"[{'class': 'syringe', 'xmin': '117', 'ymin': '19', 'xmax': '299', 'ymax': '133'}, {'class': 'ultrasound', 'xmin': '1', 'ymin': '8', 'xmax': '25', 'ymax': '224'}]"
+MS04-20200213-183752_0227.jpg,53.15,insert_needle,"[{'class': 'syringe', 'xmin': '119', 'ymin': '24', 'xmax': '296', 'ymax': '132'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '8', 'xmax': '24', 'ymax': '224'}]"
+MS04-20200213-183752_0228.jpg,53.35,insert_needle,"[{'class': 'syringe', 'xmin': '119', 'ymin': '23', 'xmax': '298', 'ymax': '133'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '10', 'xmax': '25', 'ymax': '223'}]"
+MS04-20200213-183752_0229.jpg,53.58,insert_needle,"[{'class': 'syringe', 'xmin': '114', 'ymin': '26', 'xmax': '277', 'ymax': '135'}, {'class': 'ultrasound', 'xmin': '0', 'ymin': '8', 'xmax': '22', 'ymax': '220'}]"
+MS04-20200213-183752_0230.jpg,54.17,insert_needle,"[{'class': 'syringe', 'xmin': '116', 'ymin': '29', 'xmax': '274', 'ymax': '122'}]"
+MS04-20200213-183752_0231.jpg,54.39,insert_needle,"[{'class': 'syringe', 'xmin': '109', 'ymin': '54', 'xmax': '197', 'ymax': '123'}]"
+MS04-20200213-183752_0232.jpg,54.6,insert_needle,"[{'class': 'syringe', 'xmin': '110', 'ymin': '49', 'xmax': '198', 'ymax': '123'}]"
+MS04-20200213-183752_0233.jpg,54.93,insert_needle,"[{'class': 'syringe', 'xmin': '110', 'ymin': '48', 'xmax': '199', 'ymax': '120'}]"
+MS04-20200213-183752_0234.jpg,55.13,insert_needle,"[{'class': 'syringe', 'xmin': '110', 'ymin': '45', 'xmax': '201', 'ymax': '120'}]"
+MS04-20200213-183752_0235.jpg,55.37,insert_needle,"[{'class': 'syringe', 'xmin': '105', 'ymin': '49', 'xmax': '190', 'ymax': '116'}]"
+MS04-20200213-183752_0236.jpg,55.58,insert_needle,"[{'class': 'syringe', 'xmin': '108', 'ymin': '48', 'xmax': '194', 'ymax': '116'}]"
+MS04-20200213-183752_0237.jpg,55.79,insert_needle,"[{'class': 'syringe', 'xmin': '109', 'ymin': '6', 'xmax': '261', 'ymax': '119'}]"
+MS04-20200213-183752_0238.jpg,56.02,insert_needle,"[{'class': 'syringe', 'xmin': '116', 'ymin': '11', 'xmax': '283', 'ymax': '119'}]"
+MS04-20200213-183752_0239.jpg,56.23,insert_needle,"[{'class': 'syringe', 'xmin': '116', 'ymin': '1', 'xmax': '299', 'ymax': '121'}]"
+MS04-20200213-183752_0240.jpg,56.43,insert_needle,"[{'class': 'syringe', 'xmin': '115', 'ymin': '4', 'xmax': '300', 'ymax': '121'}]"
+MS04-20200213-183752_0241.jpg,56.64,insert_needle,"[{'class': 'syringe', 'xmin': '117', 'ymin': '0', 'xmax': '309', 'ymax': '122'}]"
+MS04-20200213-183752_0242.jpg,56.85,insert_needle,"[{'class': 'syringe', 'xmin': '132', 'ymin': '1', 'xmax': '308', 'ymax': '112'}]"
+MS04-20200213-183752_0243.jpg,57.1,insert_needle,"[{'class': 'syringe', 'xmin': '132', 'ymin': '1', 'xmax': '308', 'ymax': '112'}]"
+MS04-20200213-183752_0244.jpg,57.4,insert_needle,"[{'class': 'syringe', 'xmin': '129', 'ymin': '1', 'xmax': '298', 'ymax': '112'}]"
+MS04-20200213-183752_0245.jpg,57.64,insert_needle,"[{'class': 'syringe', 'xmin': '130', 'ymin': '1', 'xmax': '298', 'ymax': '113'}]"
+MS04-20200213-183752_0246.jpg,57.84,insert_needle,"[{'class': 'syringe', 'xmin': '124', 'ymin': '2', 'xmax': '290', 'ymax': '114'}]"
+MS04-20200213-183752_0247.jpg,58.06,insert_needle,"[{'class': 'syringe', 'xmin': '124', 'ymin': '6', 'xmax': '280', 'ymax': '117'}]"
+MS04-20200213-183752_0248.jpg,58.27,insert_needle,"[{'class': 'syringe', 'xmin': '119', 'ymin': '7', 'xmax': '262', 'ymax': '114'}]"
+MS04-20200213-183752_0249.jpg,58.48,insert_needle,"[{'class': 'syringe', 'xmin': '122', 'ymin': '43', 'xmax': '218', 'ymax': '114'}]"
+MS04-20200213-183752_0250.jpg,58.69,insert_needle,"[{'class': 'syringe', 'xmin': '116', 'ymin': '39', 'xmax': '223', 'ymax': '115'}]"
+MS04-20200213-183752_0251.jpg,58.91,insert_needle,"[{'class': 'syringe', 'xmin': '116', 'ymin': '29', 'xmax': '220', 'ymax': '114'}]"
+MS04-20200213-183752_0252.jpg,59.12,insert_needle,"[{'class': 'syringe', 'xmin': '114', 'ymin': '34', 'xmax': '225', 'ymax': '114'}]"
+MS04-20200213-183752_0253.jpg,59.35,insert_needle,"[{'class': 'syringe', 'xmin': '115', 'ymin': '34', 'xmax': '227', 'ymax': '114'}]"
+MS04-20200213-183752_0254.jpg,59.65,insert_needle,"[{'class': 'syringe', 'xmin': '120', 'ymin': '28', 'xmax': '235', 'ymax': '108'}]"
+MS04-20200213-183752_0255.jpg,59.86,insert_needle,"[{'class': 'syringe', 'xmin': '120', 'ymin': '19', 'xmax': '288', 'ymax': '99'}]"
+MS04-20200213-183752_0256.jpg,60.06,insert_needle,"[{'class': 'syringe', 'xmin': '121', 'ymin': '17', 'xmax': '270', 'ymax': '100'}]"
+MS04-20200213-183752_0257.jpg,60.27,insert_needle,"[{'class': 'syringe', 'xmin': '121', 'ymin': '10', 'xmax': '265', 'ymax': '90'}]"
+MS04-20200213-183752_0258.jpg,60.49,nothing,"[{'class': 'syringe', 'xmin': '216', 'ymin': '1', 'xmax': '350', 'ymax': '27'}]"
+MS04-20200213-183752_0259.jpg,60.72,nothing,[]
+MS04-20200213-183752_0260.jpg,60.92,nothing,[]
+MS04-20200213-183752_0261.jpg,61.22,nothing,[]
+MS04-20200213-183752_0262.jpg,61.46,nothing,[]
+MS04-20200213-183752_0263.jpg,61.69,nothing,[]
+MS04-20200213-183752_0264.jpg,61.9,nothing,[]
+MS04-20200213-183752_0265.jpg,62.1,nothing,[]
+MS04-20200213-183752_0266.jpg,62.31,nothing,[]
+MS04-20200213-183752_0267.jpg,62.52,nothing,[]
+MS04-20200213-183752_0268.jpg,62.74,nothing,[]
+MS04-20200213-183752_0269.jpg,62.99,nothing,[]
+MS04-20200213-183752_0270.jpg,63.21,nothing,[]
+MS04-20200213-183752_0271.jpg,63.42,nothing,[]
+MS04-20200213-183752_0272.jpg,63.64,nothing,[]
+MS04-20200213-183752_0273.jpg,63.85,nothing,[]
+MS04-20200213-183752_0274.jpg,64.09,nothing,[]
+MS04-20200213-183752_0275.jpg,64.31,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '193', 'ymin': '9', 'xmax': '604', 'ymax': '428'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 374, 'ymin': 258, 'ymax': 353}]"
+MS04-20200213-183752_0276.jpg,64.51,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '126', 'ymin': '60', 'xmax': '588', 'ymax': '419'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 300, 'ymin': 153, 'ymax': 343}]"
+MS04-20200213-183752_0277.jpg,64.72,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '134', 'ymin': '65', 'xmax': '618', 'ymax': '408'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 300, 'ymin': 153, 'ymax': 343}]"
+MS04-20200213-183752_0278.jpg,64.93,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '120', 'ymin': '63', 'xmax': '621', 'ymax': '392'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 306, 'ymin': 189, 'ymax': 343}]"
+MS04-20200213-183752_0279.jpg,65.15,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '129', 'ymin': '46', 'xmax': '613', 'ymax': '381'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 306, 'ymin': 189, 'ymax': 343}]"
+MS04-20200213-183752_0280.jpg,65.36,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '23', 'xmax': '596', 'ymax': '361'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 306, 'ymin': 189, 'ymax': 343}]"
+MS04-20200213-183752_0281.jpg,65.9,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '129', 'ymin': '12', 'xmax': '597', 'ymax': '353'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 306, 'ymin': 189, 'ymax': 343}]"
+MS04-20200213-183752_0282.jpg,66.23,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '12', 'xmax': '594', 'ymax': '362'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 298, 'ymin': 152, 'ymax': 328}]"
+MS04-20200213-183752_0283.jpg,66.44,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '127', 'ymin': '18', 'xmax': '588', 'ymax': '367'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 289, 'ymin': 129, 'ymax': 326}]"
+MS04-20200213-183752_0284.jpg,66.66,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '130', 'ymin': '10', 'xmax': '612', 'ymax': '349'}, {'class': 'guidewire', 'xmin': 15, 'xmax': 302, 'ymin': 181, 'ymax': 322}]"
+MS04-20200213-183752_0285.jpg,66.86,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '134', 'ymin': '9', 'xmax': '616', 'ymax': '352'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 300, 'ymin': 204, 'ymax': 324}]"
+MS04-20200213-183752_0286.jpg,67.09,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '134', 'ymin': '21', 'xmax': '600', 'ymax': '366'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 290, 'ymin': 167, 'ymax': 329}]"
+MS04-20200213-183752_0287.jpg,67.31,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '133', 'ymin': '13', 'xmax': '610', 'ymax': '349'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 303, 'ymin': 191, 'ymax': 319}]"
+MS04-20200213-183752_0288.jpg,67.52,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '130', 'ymin': '16', 'xmax': '604', 'ymax': '360'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 303, 'ymin': 191, 'ymax': 319}]"
+MS04-20200213-183752_0289.jpg,67.73,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '133', 'ymin': '27', 'xmax': '592', 'ymax': '360'}, {'class': 'guidewire', 'xmin': 12, 'xmax': 289, 'ymin': 158, 'ymax': 327}]"
+MS04-20200213-183752_0290.jpg,67.93,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '131', 'ymin': '19', 'xmax': '599', 'ymax': '360'}, {'class': 'guidewire', 'xmin': 12, 'xmax': 289, 'ymin': 158, 'ymax': 327}]"
+MS04-20200213-183752_0291.jpg,68.26,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '133', 'ymin': '10', 'xmax': '603', 'ymax': '360'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 298, 'ymin': 185, 'ymax': 330}]"
+MS04-20200213-183752_0292.jpg,68.71,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '131', 'ymin': '16', 'xmax': '577', 'ymax': '351'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 304, 'ymin': 123, 'ymax': 327}]"
+MS04-20200213-183752_0293.jpg,68.91,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '130', 'ymin': '13', 'xmax': '579', 'ymax': '355'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 304, 'ymin': 123, 'ymax': 327}]"
+MS04-20200213-183752_0294.jpg,69.11,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '129', 'ymin': '8', 'xmax': '592', 'ymax': '354'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 304, 'ymin': 123, 'ymax': 327}]"
+MS04-20200213-183752_0295.jpg,69.34,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '127', 'ymin': '7', 'xmax': '585', 'ymax': '349'}, {'class': 'guidewire', 'xmin': 0, 'xmax': 304, 'ymin': 123, 'ymax': 327}]"
+MS04-20200213-183752_0296.jpg,69.54,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '126', 'ymin': '8', 'xmax': '574', 'ymax': '343'}, {'class': 'guidewire', 'xmin': 20, 'xmax': 311, 'ymin': 122, 'ymax': 324}]"
+MS04-20200213-183752_0297.jpg,69.76,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '126', 'ymin': '8', 'xmax': '574', 'ymax': '344'}, {'class': 'guidewire', 'xmin': 72, 'xmax': 305, 'ymin': 145, 'ymax': 322}]"
+MS04-20200213-183752_0298.jpg,70.08,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '7', 'xmax': '574', 'ymax': '344'}, {'class': 'guidewire', 'xmin': 72, 'xmax': 305, 'ymin': 145, 'ymax': 322}]"
+MS04-20200213-183752_0299.jpg,70.28,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '7', 'xmax': '571', 'ymax': '332'}, {'class': 'guidewire', 'xmin': 106, 'xmax': 304, 'ymin': 173, 'ymax': 313}]"
+MS04-20200213-183752_0300.jpg,70.71,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '124', 'ymin': '10', 'xmax': '570', 'ymax': '337'}]"
+MS04-20200213-183752_0301.jpg,70.92,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '125', 'ymin': '2', 'xmax': '568', 'ymax': '333'}]"
+MS04-20200213-183752_0302.jpg,71.15,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '129', 'ymin': '0', 'xmax': '567', 'ymax': '339'}]"
+MS04-20200213-183752_0303.jpg,71.46,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '126', 'ymin': '-1', 'xmax': '577', 'ymax': '348'}]"
+MS04-20200213-183752_0304.jpg,71.7,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '0', 'xmax': '588', 'ymax': '348'}]"
+MS04-20200213-183752_0305.jpg,71.9,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '127', 'ymin': '0', 'xmax': '586', 'ymax': '351'}]"
+MS04-20200213-183752_0306.jpg,72.11,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '1', 'xmax': '572', 'ymax': '337'}]"
+MS04-20200213-183752_0307.jpg,72.32,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '1', 'xmax': '564', 'ymax': '332'}]"
+MS04-20200213-183752_0308.jpg,72.53,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '127', 'ymin': '1', 'xmax': '572', 'ymax': '332'}]"
+MS04-20200213-183752_0309.jpg,72.77,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '127', 'ymin': '1', 'xmax': '569', 'ymax': '327'}]"
+MS04-20200213-183752_0310.jpg,72.98,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '127', 'ymin': '9', 'xmax': '574', 'ymax': '348'}]"
+MS04-20200213-183752_0311.jpg,73.2,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '4', 'xmax': '590', 'ymax': '342'}]"
+MS04-20200213-183752_0312.jpg,73.42,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '129', 'ymin': '12', 'xmax': '591', 'ymax': '349'}]"
+MS04-20200213-183752_0313.jpg,73.63,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '130', 'ymin': '12', 'xmax': '586', 'ymax': '335'}]"
+MS04-20200213-183752_0314.jpg,73.86,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '124', 'ymin': '0', 'xmax': '586', 'ymax': '335'}]"
+MS04-20200213-183752_0315.jpg,74.08,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '124', 'ymin': '0', 'xmax': '586', 'ymax': '349'}]"
+MS04-20200213-183752_0316.jpg,74.29,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '126', 'ymin': '13', 'xmax': '576', 'ymax': '352'}]"
+MS04-20200213-183752_0317.jpg,74.51,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '124', 'ymin': '16', 'xmax': '581', 'ymax': '355'}]"
+MS04-20200213-183752_0318.jpg,74.76,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '10', 'xmax': '588', 'ymax': '343'}]"
+MS04-20200213-183752_0319.jpg,75.07,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '125', 'ymin': '4', 'xmax': '597', 'ymax': '347'}]"
+MS04-20200213-183752_0320.jpg,75.29,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '125', 'ymin': '14', 'xmax': '613', 'ymax': '355'}]"
+MS04-20200213-183752_0321.jpg,75.6,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '125', 'ymin': '14', 'xmax': '601', 'ymax': '358'}]"
+MS04-20200213-183752_0322.jpg,75.81,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '128', 'ymin': '25', 'xmax': '600', 'ymax': '358'}]"
+MS04-20200213-183752_0323.jpg,76.12,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '125', 'ymin': '6', 'xmax': '610', 'ymax': '348'}]"
+MS04-20200213-183752_0324.jpg,76.33,insert_guidewire,"[{'class': 'guidewire_casing', 'xmin': '134', 'ymin': '0', 'xmax': '638', 'ymax': '333'}]"
+MS04-20200213-183752_0325.jpg,76.58,nothing,"[{'class': 'guidewire_casing', 'xmin': '224', 'ymin': '15', 'xmax': '639', 'ymax': '317'}, {'class': 'guidewire', 'xmin': '134', 'ymin': '64', 'xmax': '222', 'ymax': '106'}]"
+MS04-20200213-183752_0326.jpg,76.8,nothing,"[{'class': 'guidewire', 'xmin': '127', 'ymin': '0', 'xmax': '453', 'ymax': '105'}]"
+MS04-20200213-183752_0327.jpg,77.0,nothing,"[{'class': 'guidewire', 'xmin': '127', 'ymin': '23', 'xmax': '636', 'ymax': '105'}]"
+MS04-20200213-183752_0328.jpg,77.21,nothing,"[{'class': 'guidewire', 'xmin': '132', 'ymin': '76', 'xmax': '636', 'ymax': '273'}]"
+MS04-20200213-183752_0329.jpg,77.41,nothing,"[{'class': 'guidewire', 'xmin': '135', 'ymin': '83', 'xmax': '575', 'ymax': '328'}]"
+MS04-20200213-183752_0330.jpg,77.63,nothing,"[{'class': 'guidewire', 'xmin': '136', 'ymin': '86', 'xmax': '526', 'ymax': '302'}]"
+MS04-20200213-183752_0331.jpg,77.84,nothing,"[{'class': 'guidewire', 'xmin': '135', 'ymin': '94', 'xmax': '505', 'ymax': '300'}]"
+MS04-20200213-183752_0332.jpg,78.05,nothing,"[{'class': 'guidewire', 'xmin': '136', 'ymin': '94', 'xmax': '505', 'ymax': '300'}]"
+MS04-20200213-183752_0333.jpg,78.26,nothing,"[{'class': 'guidewire', 'xmin': '136', 'ymin': '93', 'xmax': '467', 'ymax': '197'}]"
+MS04-20200213-183752_0334.jpg,78.48,nothing,"[{'class': 'guidewire', 'xmin': '132', 'ymin': '99', 'xmax': '523', 'ymax': '318'}]"
+MS04-20200213-183752_0335.jpg,78.68,nothing,"[{'class': 'guidewire', 'xmin': '406', 'ymin': '164', 'xmax': '516', 'ymax': '313'}]"
+MS04-20200213-183752_0336.jpg,78.9,nothing,"[{'class': 'guidewire', 'xmin': '430', 'ymin': '185', 'xmax': '494', 'ymax': '300'}]"
+MS04-20200213-183752_0337.jpg,79.11,nothing,"[{'class': 'guidewire', 'xmin': '413', 'ymin': '190', 'xmax': '473', 'ymax': '289'}]"
+MS04-20200213-183752_0338.jpg,79.41,nothing,[]
+MS04-20200213-183752_0339.jpg,79.64,nothing,[]
+MS04-20200213-183752_0340.jpg,79.85,nothing,[]
+MS04-20200213-183752_0341.jpg,80.08,nothing,[]
+MS04-20200213-183752_0342.jpg,80.29,nothing,[]
+MS04-20200213-183752_0343.jpg,80.6,nothing,[]
+MS04-20200213-183752_0344.jpg,80.81,nothing,[]
+MS04-20200213-183752_0345.jpg,81.03,nothing,[]
+MS04-20200213-183752_0346.jpg,81.24,nothing,[]
+MS04-20200213-183752_0347.jpg,81.46,nothing,[]
+MS04-20200213-183752_0348.jpg,81.69,nothing,[]
+MS04-20200213-183752_0349.jpg,81.9,nothing,[]
+MS04-20200213-183752_0350.jpg,82.11,nothing,[]
+MS04-20200213-183752_0351.jpg,82.31,nothing,[]
+MS04-20200213-183752_0352.jpg,82.53,nothing,[]
+MS04-20200213-183752_0353.jpg,82.74,nothing,[]
+MS04-20200213-183752_0354.jpg,82.96,nothing,[]
+MS04-20200213-183752_0355.jpg,83.16,nothing,[]
+MS04-20200213-183752_0356.jpg,83.36,nothing,[]
+MS04-20200213-183752_0357.jpg,83.58,nothing,[]
+MS04-20200213-183752_0358.jpg,83.81,nothing,[]
+MS04-20200213-183752_0359.jpg,84.02,nothing,[]
+MS04-20200213-183752_0360.jpg,84.23,nothing,[]
+MS04-20200213-183752_0361.jpg,84.49,nothing,[]
+MS04-20200213-183752_0362.jpg,84.71,nothing,[]
+MS04-20200213-183752_0363.jpg,84.93,nothing,[]
+MS04-20200213-183752_0364.jpg,85.16,nothing,[]
+MS04-20200213-183752_0365.jpg,85.37,nothing,[]
+MS04-20200213-183752_0366.jpg,85.68,nothing,[]
+MS04-20200213-183752_0367.jpg,85.91,nothing,"[{'class': 'syringe', 'xmin': '115', 'ymin': '17', 'xmax': '301', 'ymax': '133'}]"
+MS04-20200213-183752_0368.jpg,86.11,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '154', 'xmax': '53', 'ymax': '181'}]"
+MS04-20200213-183752_0369.jpg,86.32,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '154', 'xmax': '58', 'ymax': '184'}]"
+MS04-20200213-183752_0370.jpg,86.52,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '149', 'xmax': '68', 'ymax': '184'}]"
+MS04-20200213-183752_0371.jpg,86.74,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '149', 'xmax': '71', 'ymax': '183'}]"
+MS04-20200213-183752_0372.jpg,86.94,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '147', 'xmax': '71', 'ymax': '183'}]"
+MS04-20200213-183752_0373.jpg,87.16,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '151', 'xmax': '64', 'ymax': '184'}]"
+MS04-20200213-183752_0374.jpg,87.38,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '147', 'xmax': '67', 'ymax': '183'}]"
+MS04-20200213-183752_0375.jpg,87.59,nothing,[]
+MS04-20200213-183752_0376.jpg,87.82,nothing,[]
+MS04-20200213-183752_0377.jpg,88.02,nothing,[]
+MS04-20200213-183752_0378.jpg,88.25,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '118', 'xmax': '141', 'ymax': '184'}]"
+MS04-20200213-183752_0379.jpg,88.46,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '91', 'xmax': '244', 'ymax': '184'}]"
+MS04-20200213-183752_0380.jpg,88.68,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '92', 'xmax': '340', 'ymax': '180'}]"
+MS04-20200213-183752_0381.jpg,88.89,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '86', 'xmax': '451', 'ymax': '183'}]"
+MS04-20200213-183752_0382.jpg,89.12,nothing,"[{'class': 'guidewire', 'xmin': '5', 'ymin': '108', 'xmax': '635', 'ymax': '183'}]"
+MS04-20200213-183752_0383.jpg,89.43,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '128', 'xmax': '634', 'ymax': '184'}]"
+MS04-20200213-183752_0384.jpg,89.64,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '135', 'xmax': '637', 'ymax': '210'}]"
+MS04-20200213-183752_0385.jpg,89.85,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '135', 'xmax': '637', 'ymax': '237'}]"
+MS04-20200213-183752_0386.jpg,90.09,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '149', 'xmax': '638', 'ymax': '260'}]"
+MS04-20200213-183752_0387.jpg,90.29,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '129', 'xmax': '596', 'ymax': '267'}]"
+MS04-20200213-183752_0388.jpg,90.61,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '129', 'xmax': '513', 'ymax': '245'}]"
+MS04-20200213-183752_0389.jpg,90.82,nothing,"[{'class': 'guidewire', 'xmin': '-1', 'ymin': '125', 'xmax': '621', 'ymax': '287'}]"
+MS04-20200213-183752_0390.jpg,91.02,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '125', 'xmax': '430', 'ymax': '266'}]"
+MS04-20200213-183752_0391.jpg,91.25,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '127', 'xmax': '378', 'ymax': '183'}]"
+MS04-20200213-183752_0392.jpg,91.46,nothing,"[{'class': 'guidewire', 'xmin': '5', 'ymin': '130', 'xmax': '527', 'ymax': '270'}]"
+MS04-20200213-183752_0393.jpg,91.67,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '141', 'xmax': '424', 'ymax': '227'}]"
+MS04-20200213-183752_0394.jpg,91.91,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '134', 'xmax': '461', 'ymax': '281'}]"
+MS04-20200213-183752_0395.jpg,92.13,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '132', 'xmax': '502', 'ymax': '311'}]"
+MS04-20200213-183752_0396.jpg,92.33,nothing,"[{'class': 'guidewire', 'xmin': '5', 'ymin': '131', 'xmax': '455', 'ymax': '284'}]"
+MS04-20200213-183752_0397.jpg,92.56,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '128', 'xmax': '530', 'ymax': '320'}]"
+MS04-20200213-183752_0398.jpg,92.77,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '128', 'xmax': '482', 'ymax': '294'}]"
+MS04-20200213-183752_0399.jpg,93.0,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '125', 'xmax': '458', 'ymax': '283'}]"
+MS04-20200213-183752_0400.jpg,93.2,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '127', 'xmax': '513', 'ymax': '316'}]"
+MS04-20200213-183752_0401.jpg,93.41,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '138', 'xmax': '474', 'ymax': '287'}]"
+MS04-20200213-183752_0402.jpg,93.61,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '138', 'xmax': '466', 'ymax': '280'}]"
+MS04-20200213-183752_0403.jpg,93.81,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '135', 'xmax': '523', 'ymax': '320'}]"
+MS04-20200213-183752_0404.jpg,94.03,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '135', 'xmax': '494', 'ymax': '300'}]"
+MS04-20200213-183752_0405.jpg,94.24,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '136', 'xmax': '466', 'ymax': '283'}]"
+MS04-20200213-183752_0406.jpg,94.45,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '136', 'xmax': '495', 'ymax': '307'}]"
+MS04-20200213-183752_0407.jpg,94.66,nothing,"[{'class': 'guidewire', 'xmin': '6', 'ymin': '127', 'xmax': '518', 'ymax': '317'}]"
+MS04-20200213-183752_0408.jpg,94.87,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '128', 'xmax': '474', 'ymax': '291'}]"
+MS04-20200213-183752_0409.jpg,95.08,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '132', 'xmax': '473', 'ymax': '291'}]"
+MS04-20200213-183752_0410.jpg,95.29,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '132', 'xmax': '513', 'ymax': '314'}]"
+MS04-20200213-183752_0411.jpg,95.52,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '128', 'xmax': '473', 'ymax': '292'}]"
+MS04-20200213-183752_0412.jpg,95.73,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '128', 'xmax': '480', 'ymax': '291'}]"
+MS04-20200213-183752_0413.jpg,95.99,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '138', 'xmax': '484', 'ymax': '291'}]"
+MS04-20200213-183752_0414.jpg,96.2,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '130', 'xmax': '469', 'ymax': '287'}]"
+MS04-20200213-183752_0415.jpg,96.43,nothing,"[{'class': 'guidewire', 'xmin': '401', 'ymin': '197', 'xmax': '469', 'ymax': '287'}]"
+MS04-20200213-183752_0416.jpg,96.74,nothing,"[{'class': 'guidewire', 'xmin': '415', 'ymin': '195', 'xmax': '471', 'ymax': '287'}]"
+MS04-20200213-183752_0417.jpg,96.96,nothing,[]
+MS04-20200213-183752_0418.jpg,97.16,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '142', 'xmax': '104', 'ymax': '185'}]"
+MS04-20200213-183752_0419.jpg,97.39,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '142', 'xmax': '99', 'ymax': '183'}]"
+MS04-20200213-183752_0420.jpg,97.61,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '132', 'xmax': '94', 'ymax': '183'}]"
+MS04-20200213-183752_0421.jpg,97.84,nothing,[]
+MS04-20200213-183752_0422.jpg,98.05,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '118', 'xmax': '144', 'ymax': '184'}]"
+MS04-20200213-183752_0423.jpg,98.28,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '103', 'xmax': '500', 'ymax': '283'}]"
+MS04-20200213-183752_0424.jpg,98.49,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '103', 'xmax': '427', 'ymax': '260'}]"
+MS04-20200213-183752_0425.jpg,98.71,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '101', 'xmax': '457', 'ymax': '278'}]"
+MS04-20200213-183752_0426.jpg,99.04,nothing,[]
+MS04-20200213-183752_0427.jpg,99.35,nothing,[]
+MS04-20200213-183752_0428.jpg,99.55,nothing,[]
+MS04-20200213-183752_0429.jpg,99.77,nothing,[]
+MS04-20200213-183752_0430.jpg,100.01,nothing,[]
+MS04-20200213-183752_0431.jpg,100.22,nothing,[]
+MS04-20200213-183752_0432.jpg,100.42,nothing,[]
+MS04-20200213-183752_0433.jpg,100.69,nothing,[]
+MS04-20200213-183752_0434.jpg,101.04,Cross-section,[]
+MS04-20200213-183752_0435.jpg,101.26,Cross-section,[]
+MS04-20200213-183752_0436.jpg,101.49,Cross-section,[]
+MS04-20200213-183752_0437.jpg,101.71,Cross-section,[]
+MS04-20200213-183752_0438.jpg,101.93,Cross-section,[]
+MS04-20200213-183752_0439.jpg,102.14,Cross-section,[]
+MS04-20200213-183752_0440.jpg,102.36,Cross-section,[]
+MS04-20200213-183752_0441.jpg,102.59,Cross-section,[]
+MS04-20200213-183752_0442.jpg,102.82,Cross-section,[]
+MS04-20200213-183752_0443.jpg,103.03,Cross-section,[]
+MS04-20200213-183752_0444.jpg,103.24,Cross-section,[]
+MS04-20200213-183752_0445.jpg,103.46,Cross-section,[]
+MS04-20200213-183752_0446.jpg,103.68,Cross-section,[]
+MS04-20200213-183752_0447.jpg,103.9,Cross-section,[]
+MS04-20200213-183752_0448.jpg,104.12,Cross-section,[]
+MS04-20200213-183752_0449.jpg,104.33,Cross-section,[]
+MS04-20200213-183752_0450.jpg,104.54,Cross-section,[]
+MS04-20200213-183752_0451.jpg,104.78,Cross-section,[]
+MS04-20200213-183752_0452.jpg,104.99,Cross-section,[]
+MS04-20200213-183752_0453.jpg,105.19,Cross-section,[]
+MS04-20200213-183752_0454.jpg,105.4,Cross-section,[]
+MS04-20200213-183752_0455.jpg,105.71,Cross-section,[]
+MS04-20200213-183752_0456.jpg,105.93,Cross-section,[]
+MS04-20200213-183752_0457.jpg,106.14,Cross-section,[]
+MS04-20200213-183752_0458.jpg,106.35,Cross-section,[]
+MS04-20200213-183752_0459.jpg,106.55,Cross-section,[]
+MS04-20200213-183752_0460.jpg,106.75,Cross-section,[]
+MS04-20200213-183752_0461.jpg,106.97,Cross-section,[]
+MS04-20200213-183752_0462.jpg,107.22,Cross-section,[]
+MS04-20200213-183752_0463.jpg,107.48,nothing,[]
+MS04-20200213-183752_0464.jpg,107.69,nothing,[]
+MS04-20200213-183752_0465.jpg,107.9,nothing,[]
+MS04-20200213-183752_0466.jpg,108.12,nothing,[]
+MS04-20200213-183752_0467.jpg,108.42,nothing,[]
+MS04-20200213-183752_0468.jpg,108.63,nothing,[]
+MS04-20200213-183752_0469.jpg,108.85,nothing,[]
+MS04-20200213-183752_0470.jpg,109.06,nothing,[]
+MS04-20200213-183752_0471.jpg,109.29,nothing,[]
+MS04-20200213-183752_0472.jpg,109.5,nothing,[]
+MS04-20200213-183752_0473.jpg,109.72,nothing,[]
+MS04-20200213-183752_0474.jpg,109.93,nothing,[]
+MS04-20200213-183752_0475.jpg,110.23,nothing,[]
+MS04-20200213-183752_0476.jpg,110.48,nothing,[]
+MS04-20200213-183752_0477.jpg,110.7,nothing,[]
+MS04-20200213-183752_0478.jpg,111.01,nothing,[]
+MS04-20200213-183752_0479.jpg,111.24,nothing,[]
+MS04-20200213-183752_0480.jpg,111.44,nothing,[]
+MS04-20200213-183752_0481.jpg,111.66,nothing,[]
+MS04-20200213-183752_0482.jpg,111.88,nothing,[]
+MS04-20200213-183752_0483.jpg,112.1,nothing,[]
+MS04-20200213-183752_0484.jpg,112.31,nothing,[]
+MS04-20200213-183752_0485.jpg,112.51,nothing,[]
+MS04-20200213-183752_0486.jpg,112.74,nothing,[]
+MS04-20200213-183752_0487.jpg,112.98,nothing,[]
+MS04-20200213-183752_0488.jpg,113.2,nothing,[]
+MS04-20200213-183752_0489.jpg,113.4,Cross-section,[]
+MS04-20200213-183752_0490.jpg,113.94,Cross-section,[]
+MS04-20200213-183752_0491.jpg,114.15,Cross-section,[]
+MS04-20200213-183752_0492.jpg,114.41,nothing,[]
+MS04-20200213-183752_0493.jpg,114.62,nothing,[]
+MS04-20200213-183752_0494.jpg,114.83,nothing,[]
+MS04-20200213-183752_0495.jpg,115.04,nothing,[]
+MS04-20200213-183752_0496.jpg,115.3,nothing,[]
+MS04-20200213-183752_0497.jpg,115.53,nothing,[]
+MS04-20200213-183752_0498.jpg,115.76,nothing,[]
+MS04-20200213-183752_0499.jpg,115.97,nothing,[]
+MS04-20200213-183752_0500.jpg,116.18,nothing,[]
+MS04-20200213-183752_0501.jpg,116.39,nothing,[]
+MS04-20200213-183752_0502.jpg,116.6,nothing,[]
+MS04-20200213-183752_0503.jpg,116.82,nothing,[]
+MS04-20200213-183752_0504.jpg,117.04,nothing,[]
+MS04-20200213-183752_0505.jpg,117.26,nothing,[]
+MS04-20200213-183752_0506.jpg,117.47,nothing,[]
+MS04-20200213-183752_0507.jpg,117.69,nothing,[]
+MS04-20200213-183752_0508.jpg,117.91,nothing,[]
+MS04-20200213-183752_0509.jpg,118.13,nothing,[]
+MS04-20200213-183752_0510.jpg,118.34,nothing,[]
+MS04-20200213-183752_0511.jpg,118.54,nothing,[]
+MS04-20200213-183752_0512.jpg,118.76,nothing,[]
+MS04-20200213-183752_0513.jpg,119.07,nothing,[]
+MS04-20200213-183752_0514.jpg,119.31,nothing,[]
+MS04-20200213-183752_0515.jpg,119.55,Long-axis,[]
+MS04-20200213-183752_0516.jpg,119.78,Long-axis,[]
+MS04-20200213-183752_0517.jpg,119.99,Long-axis,[]
+MS04-20200213-183752_0518.jpg,120.24,Long-axis,[]
+MS04-20200213-183752_0519.jpg,120.49,Long-axis,[]
+MS04-20200213-183752_0520.jpg,120.72,Long-axis,[]
+MS04-20200213-183752_0521.jpg,120.96,nothing,[]
+MS04-20200213-183752_0522.jpg,121.18,nothing,[]
+MS04-20200213-183752_0523.jpg,121.39,nothing,[]
+MS04-20200213-183752_0524.jpg,121.62,nothing,[]
+MS04-20200213-183752_0525.jpg,121.83,nothing,[]
+MS04-20200213-183752_0526.jpg,122.06,nothing,[]
+MS04-20200213-183752_0527.jpg,122.29,nothing,[]
+MS04-20200213-183752_0528.jpg,122.5,nothing,[]
+MS04-20200213-183752_0529.jpg,122.75,nothing,[]
+MS04-20200213-183752_0530.jpg,122.97,nothing,[]
+MS04-20200213-183752_0531.jpg,123.19,nothing,[]
+MS04-20200213-183752_0532.jpg,123.61,nothing,[]
+MS04-20200213-183752_0533.jpg,123.82,nothing,[]
+MS04-20200213-183752_0534.jpg,124.04,nothing,[]
+MS04-20200213-183752_0535.jpg,124.27,nothing,[]
+MS04-20200213-183752_0536.jpg,124.47,nothing,[]
+MS04-20200213-183752_0537.jpg,124.69,nothing,[]
+MS04-20200213-183752_0538.jpg,124.89,nothing,[]
+MS04-20200213-183752_0539.jpg,125.11,nothing,[]
+MS04-20200213-183752_0540.jpg,125.44,nothing,[]
+MS04-20200213-183752_0541.jpg,125.65,nothing,[]
+MS04-20200213-183752_0542.jpg,125.87,nothing,[]
+MS04-20200213-183752_0543.jpg,126.14,nothing,[]
+MS04-20200213-183752_0544.jpg,126.37,nothing,[]
+MS04-20200213-183752_0545.jpg,126.58,nothing,[]
+MS04-20200213-183752_0546.jpg,126.81,nothing,[]
+MS04-20200213-183752_0547.jpg,127.02,nothing,[]
+MS04-20200213-183752_0548.jpg,127.25,nothing,[]
+MS04-20200213-183752_0549.jpg,127.47,nothing,[]
+MS04-20200213-183752_0550.jpg,127.7,nothing,[]
+MS04-20200213-183752_0551.jpg,127.91,nothing,[]
+MS04-20200213-183752_0552.jpg,128.11,nothing,[]
+MS04-20200213-183752_0553.jpg,128.41,nothing,[]
+MS04-20200213-183752_0554.jpg,128.62,nothing,[]
+MS04-20200213-183752_0555.jpg,128.92,nothing,[]
+MS04-20200213-183752_0556.jpg,129.13,nothing,[]
+MS04-20200213-183752_0557.jpg,129.36,nothing,[]
+MS04-20200213-183752_0558.jpg,129.59,nothing,[]
+MS04-20200213-183752_0559.jpg,129.81,nothing,[]
+MS04-20200213-183752_0560.jpg,130.13,nothing,[]
+MS04-20200213-183752_0561.jpg,130.35,nothing,[]
+MS04-20200213-183752_0562.jpg,130.56,nothing,[]
+MS04-20200213-183752_0563.jpg,130.87,nothing,[]
+MS04-20200213-183752_0564.jpg,131.12,nothing,[]
+MS04-20200213-183752_0565.jpg,131.35,nothing,[]
+MS04-20200213-183752_0566.jpg,131.59,nothing,[]
+MS04-20200213-183752_0567.jpg,131.8,nothing,[]
+MS04-20200213-183752_0568.jpg,132.02,nothing,[]
+MS04-20200213-183752_0569.jpg,132.23,nothing,[]
+MS04-20200213-183752_0570.jpg,132.48,nothing,[]
+MS04-20200213-183752_0571.jpg,132.69,nothing,[]
+MS04-20200213-183752_0572.jpg,132.91,nothing,[]
+MS04-20200213-183752_0573.jpg,133.13,nothing,[]
+MS04-20200213-183752_0574.jpg,133.36,nothing,[]
+MS04-20200213-183752_0575.jpg,133.57,nothing,[]
+MS04-20200213-183752_0576.jpg,133.8,nothing,[]
+MS04-20200213-183752_0577.jpg,134.01,nothing,[]
+MS04-20200213-183752_0578.jpg,134.24,nothing,[]
+MS04-20200213-183752_0579.jpg,134.46,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '118', 'xmax': '433', 'ymax': '229'}]"
+MS04-20200213-183752_0580.jpg,134.69,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '104', 'xmax': '431', 'ymax': '232'}]"
+MS04-20200213-183752_0581.jpg,134.91,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '105', 'xmax': '440', 'ymax': '246'}]"
+MS04-20200213-183752_0582.jpg,135.13,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '105', 'xmax': '436', 'ymax': '248'}]"
+MS04-20200213-183752_0583.jpg,135.36,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '103', 'xmax': '436', 'ymax': '244'}]"
+MS04-20200213-183752_0584.jpg,135.58,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '103', 'xmax': '439', 'ymax': '251'}]"
+MS04-20200213-183752_0585.jpg,136.22,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '100', 'xmax': '444', 'ymax': '259'}]"
+MS04-20200213-183752_0586.jpg,136.43,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '101', 'xmax': '453', 'ymax': '266'}]"
+MS04-20200213-183752_0587.jpg,136.65,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '105', 'xmax': '453', 'ymax': '266'}]"
+MS04-20200213-183752_0588.jpg,136.9,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '106', 'xmax': '465', 'ymax': '271'}]"
+MS04-20200213-183752_0589.jpg,137.14,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '103', 'xmax': '466', 'ymax': '271'}]"
+MS04-20200213-183752_0590.jpg,137.35,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '103', 'xmax': '468', 'ymax': '285'}]"
+MS04-20200213-183752_0591.jpg,137.56,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '105', 'xmax': '467', 'ymax': '280'}]"
+MS04-20200213-183752_0592.jpg,137.79,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '102', 'xmax': '467', 'ymax': '279'}]"
+MS04-20200213-183752_0593.jpg,138.21,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '102', 'xmax': '464', 'ymax': '287'}]"
+MS04-20200213-183752_0594.jpg,138.42,scalpel,"[{'class': 'scalpel', 'xmin': '107', 'ymin': '0', 'xmax': '534', 'ymax': '134'}, {'class': 'guidewire', 'xmin': '3', 'ymin': '128', 'xmax': '113', 'ymax': '186'}]"
+MS04-20200213-183752_0595.jpg,138.65,scalpel,"[{'class': 'scalpel', 'xmin': '2', 'ymin': '66', 'xmax': '284', 'ymax': '164'}, {'class': 'guidewire', 'xmin': '0', 'ymin': '148', 'xmax': '73', 'ymax': '184'}]"
+MS04-20200213-183752_0596.jpg,138.88,scalpel,"[{'class': 'scalpel', 'xmin': '3', 'ymin': '103', 'xmax': '249', 'ymax': '186'}]"
+MS04-20200213-183752_0597.jpg,139.1,scalpel,"[{'class': 'scalpel', 'xmin': '2', 'ymin': '104', 'xmax': '246', 'ymax': '186'}]"
+MS04-20200213-183752_0598.jpg,139.32,scalpel,"[{'class': 'scalpel', 'xmin': '2', 'ymin': '104', 'xmax': '246', 'ymax': '184'}]"
+MS04-20200213-183752_0599.jpg,139.54,scalpel,"[{'class': 'scalpel', 'xmin': '3', 'ymin': '103', 'xmax': '239', 'ymax': '184'}]"
+MS04-20200213-183752_0600.jpg,139.74,scalpel,"[{'class': 'scalpel', 'xmin': '13', 'ymin': '35', 'xmax': '305', 'ymax': '134'}, {'class': 'guidewire', 'xmin': '2', 'ymin': '121', 'xmax': '146', 'ymax': '185'}]"
+MS04-20200213-183752_0601.jpg,139.97,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '100', 'xmax': '454', 'ymax': '265'}]"
+MS04-20200213-183752_0602.jpg,140.19,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '100', 'xmax': '457', 'ymax': '272'}]"
+MS04-20200213-183752_0603.jpg,140.49,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '107', 'xmax': '471', 'ymax': '285'}]"
+MS04-20200213-183752_0604.jpg,140.71,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '107', 'xmax': '473', 'ymax': '289'}]"
+MS04-20200213-183752_0605.jpg,140.93,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '102', 'xmax': '472', 'ymax': '289'}]"
+MS04-20200213-183752_0606.jpg,141.24,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '102', 'xmax': '472', 'ymax': '288'}]"
+MS04-20200213-183752_0607.jpg,141.48,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '105', 'xmax': '473', 'ymax': '288'}]"
+MS04-20200213-183752_0608.jpg,141.68,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '106', 'xmax': '474', 'ymax': '289'}]"
+MS04-20200213-183752_0609.jpg,141.91,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '99', 'xmax': '474', 'ymax': '289'}]"
+MS04-20200213-183752_0610.jpg,142.16,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '99', 'xmax': '466', 'ymax': '287'}]"
+MS04-20200213-183752_0611.jpg,142.38,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '106', 'xmax': '474', 'ymax': '291'}]"
+MS04-20200213-183752_0612.jpg,142.6,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '100', 'xmax': '474', 'ymax': '291'}]"
+MS04-20200213-183752_0613.jpg,142.81,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '100', 'xmax': '468', 'ymax': '288'}]"
+MS04-20200213-183752_0614.jpg,143.03,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '105', 'xmax': '468', 'ymax': '288'}]"
+MS04-20200213-183752_0615.jpg,143.24,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '104', 'xmax': '468', 'ymax': '288'}, {'class': 'dilator', 'xmin': 486, 'xmax': 606, 'ymin': 179, 'ymax': 222}]"
+MS04-20200213-183752_0616.jpg,143.45,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '104', 'xmax': '470', 'ymax': '295'}, {'class': 'dilator', 'xmin': 432, 'xmax': 640, 'ymin': 73, 'ymax': 188}]"
+MS04-20200213-183752_0617.jpg,143.66,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '104', 'xmax': '471', 'ymax': '288'}, {'class': 'dilator', 'xmin': 443, 'xmax': 515, 'ymin': 203, 'ymax': 234}]"
+MS04-20200213-183752_0618.jpg,143.89,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '101', 'xmax': '472', 'ymax': '288'}, {'class': 'dilator', 'xmin': 448, 'xmax': 523, 'ymin': 173, 'ymax': 230}]"
+MS04-20200213-183752_0619.jpg,144.11,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '101', 'xmax': '466', 'ymax': '290'}]"
+MS04-20200213-183752_0620.jpg,144.33,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '94', 'xmax': '453', 'ymax': '189'}]"
+MS04-20200213-183752_0621.jpg,144.54,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '90', 'xmax': '497', 'ymax': '189'}, {'class': 'dilator', 'xmin': 516, 'xmax': 550, 'ymin': 105, 'ymax': 149}]"
+MS04-20200213-183752_0622.jpg,144.76,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '96', 'xmax': '497', 'ymax': '186'}, {'class': 'dilator', 'xmin': 541, 'xmax': 611, 'ymin': 88, 'ymax': 218}]"
+MS04-20200213-183752_0623.jpg,144.97,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '80', 'xmax': '520', 'ymax': '188'}, {'class': 'dilator', 'xmin': 550, 'xmax': 618, 'ymin': 72, 'ymax': 203}]"
+MS04-20200213-183752_0624.jpg,145.19,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '80', 'xmax': '510', 'ymax': '188'}, {'class': 'dilator', 'xmin': 550, 'xmax': 618, 'ymin': 72, 'ymax': 203}]"
+MS04-20200213-183752_0625.jpg,145.41,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '56', 'xmax': '612', 'ymax': '186'}]"
+MS04-20200213-183752_0626.jpg,145.64,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '13', 'xmax': '632', 'ymax': '186'}]"
+MS04-20200213-183752_0627.jpg,145.88,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '17', 'xmax': '639', 'ymax': '189'}]"
+MS04-20200213-183752_0628.jpg,146.11,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '16', 'xmax': '638', 'ymax': '189'}]"
+MS04-20200213-183752_0629.jpg,146.41,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '24', 'xmax': '638', 'ymax': '185'}]"
+MS04-20200213-183752_0630.jpg,146.62,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '13', 'xmax': '638', 'ymax': '185'}]"
+MS04-20200213-183752_0631.jpg,146.93,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '13', 'xmax': '638', 'ymax': '184'}]"
+MS04-20200213-183752_0632.jpg,147.15,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '24', 'xmax': '637', 'ymax': '184'}]"
+MS04-20200213-183752_0633.jpg,147.46,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '24', 'xmax': '639', 'ymax': '190'}]"
+MS04-20200213-183752_0634.jpg,147.76,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '35', 'xmax': '639', 'ymax': '189'}]"
+MS04-20200213-183752_0635.jpg,147.97,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '37', 'xmax': '639', 'ymax': '191'}]"
+MS04-20200213-183752_0636.jpg,148.51,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '40', 'xmax': '638', 'ymax': '189'}]"
+MS04-20200213-183752_0637.jpg,148.72,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '40', 'xmax': '638', 'ymax': '190'}]"
+MS04-20200213-183752_0638.jpg,148.93,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '40', 'xmax': '637', 'ymax': '190'}]"
+MS04-20200213-183752_0639.jpg,149.24,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '40', 'xmax': '637', 'ymax': '187'}]"
+MS04-20200213-183752_0640.jpg,149.46,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '39', 'xmax': '639', 'ymax': '188'}]"
+MS04-20200213-183752_0641.jpg,149.69,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '36', 'xmax': '639', 'ymax': '190'}]"
+MS04-20200213-183752_0642.jpg,149.9,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '34', 'xmax': '638', 'ymax': '190'}]"
+MS04-20200213-183752_0643.jpg,150.11,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '34', 'xmax': '638', 'ymax': '190'}]"
+MS04-20200213-183752_0644.jpg,150.33,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '42', 'xmax': '638', 'ymax': '190'}]"
+MS04-20200213-183752_0645.jpg,150.57,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '42', 'xmax': '638', 'ymax': '188'}]"
+MS04-20200213-183752_0646.jpg,150.79,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '39', 'xmax': '636', 'ymax': '188'}]"
+MS04-20200213-183752_0647.jpg,151.0,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '39', 'xmax': '636', 'ymax': '190'}]"
+MS04-20200213-183752_0648.jpg,151.22,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '27', 'xmax': '638', 'ymax': '190'}]"
+MS04-20200213-183752_0649.jpg,151.44,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '23', 'xmax': '638', 'ymax': '184'}]"
+MS04-20200213-183752_0650.jpg,151.65,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '30', 'xmax': '637', 'ymax': '187'}]"
+MS04-20200213-183752_0651.jpg,151.96,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '7', 'xmax': '637', 'ymax': '187'}]"
+MS04-20200213-183752_0652.jpg,152.18,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '2', 'xmax': '616', 'ymax': '183'}]"
+MS04-20200213-183752_0653.jpg,152.42,nothing,"[{'class': 'guidewire', 'xmin': '7', 'ymin': '3', 'xmax': '589', 'ymax': '185'}]"
+MS04-20200213-183752_0654.jpg,152.64,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '5', 'xmax': '587', 'ymax': '190'}]"
+MS04-20200213-183752_0655.jpg,152.84,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '4', 'xmax': '480', 'ymax': '186'}]"
+MS04-20200213-183752_0656.jpg,153.05,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '4', 'xmax': '500', 'ymax': '187'}]"
+MS04-20200213-183752_0657.jpg,153.28,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '0', 'xmax': '463', 'ymax': '183'}]"
+MS04-20200213-183752_0658.jpg,153.51,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '2', 'xmax': '423', 'ymax': '183'}]"
+MS04-20200213-183752_0659.jpg,153.73,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '0', 'xmax': '453', 'ymax': '184'}]"
+MS04-20200213-183752_0660.jpg,153.94,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '1', 'xmax': '463', 'ymax': '185'}]"
+MS04-20200213-183752_0661.jpg,154.16,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '1', 'xmax': '469', 'ymax': '182'}]"
+MS04-20200213-183752_0662.jpg,154.37,nothing,"[{'class': 'guidewire', 'xmin': '5', 'ymin': '0', 'xmax': '467', 'ymax': '182'}]"
+MS04-20200213-183752_0663.jpg,154.58,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '1', 'xmax': '498', 'ymax': '187'}]"
+MS04-20200213-183752_0664.jpg,154.83,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '3', 'xmax': '424', 'ymax': '187'}]"
+MS04-20200213-183752_0665.jpg,155.06,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '2', 'xmax': '465', 'ymax': '185'}]"
+MS04-20200213-183752_0666.jpg,155.38,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '1', 'xmax': '460', 'ymax': '185'}]"
+MS04-20200213-183752_0667.jpg,155.61,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '30', 'xmax': '358', 'ymax': '186'}, {'class': 'dilator', 'xmin': '358', 'ymin': '3', 'xmax': '435', 'ymax': '33'}]"
+MS04-20200213-183752_0668.jpg,155.93,dilator,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '33', 'xmax': '304', 'ymax': '184'}, {'class': 'dilator', 'xmin': '299', 'ymin': '4', 'xmax': '454', 'ymax': '37'}]"
+MS04-20200213-183752_0669.jpg,156.16,dilator,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '33', 'xmax': '302', 'ymax': '182'}, {'class': 'dilator', 'xmin': '305', 'ymin': '7', 'xmax': '523', 'ymax': '37'}]"
+MS04-20200213-183752_0670.jpg,156.41,dilator,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '28', 'xmax': '298', 'ymax': '186'}, {'class': 'dilator', 'xmin': '298', 'ymin': '9', 'xmax': '476', 'ymax': '32'}]"
+MS04-20200213-183752_0671.jpg,156.61,dilator,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '26', 'xmax': '294', 'ymax': '187'}, {'class': 'dilator', 'xmin': '298', 'ymin': '19', 'xmax': '447', 'ymax': '31'}]"
+MS04-20200213-183752_0672.jpg,156.83,dilator,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '65', 'xmax': '273', 'ymax': '184'}, {'class': 'dilator', 'xmin': '270', 'ymin': '26', 'xmax': '439', 'ymax': '66'}]"
+MS04-20200213-183752_0673.jpg,157.05,dilator,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '85', 'xmax': '217', 'ymax': '184'}, {'class': 'dilator', 'xmin': '219', 'ymin': '31', 'xmax': '455', 'ymax': '85'}]"
+MS04-20200213-183752_0674.jpg,157.27,dilator,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '140', 'xmax': '95', 'ymax': '186'}, {'class': 'dilator', 'xmin': '94', 'ymin': '31', 'xmax': '355', 'ymax': '139'}]"
+MS04-20200213-183752_0675.jpg,157.49,dilator,"[{'class': 'dilator', 'xmin': '2', 'ymin': '58', 'xmax': '252', 'ymax': '186'}]"
+MS04-20200213-183752_0676.jpg,157.74,dilator,"[{'class': 'dilator', 'xmin': '3', 'ymin': '61', 'xmax': '244', 'ymax': '184'}]"
+MS04-20200213-183752_0677.jpg,157.95,dilator,"[{'class': 'dilator', 'xmin': '-1', 'ymin': '67', 'xmax': '243', 'ymax': '187'}]"
+MS04-20200213-183752_0678.jpg,158.16,dilator,"[{'class': 'dilator', 'xmin': '1', 'ymin': '62', 'xmax': '244', 'ymax': '189'}]"
+MS04-20200213-183752_0679.jpg,158.6,dilator,"[{'class': 'dilator', 'xmin': '148', 'ymin': '37', 'xmax': '312', 'ymax': '107'}, {'class': 'guidewire', 'xmin': '1', 'ymin': '68', 'xmax': '639', 'ymax': '187'}]"
+MS04-20200213-183752_0680.jpg,158.81,dilator,"[{'class': 'dilator', 'xmin': '202', 'ymin': '23', 'xmax': '392', 'ymax': '86'}, {'class': 'guidewire', 'xmin': '0', 'ymin': '82', 'xmax': '638', 'ymax': '187'}]"
+MS04-20200213-183752_0681.jpg,159.04,dilator,"[{'class': 'dilator', 'xmin': '220', 'ymin': '23', 'xmax': '438', 'ymax': '91'}, {'class': 'guidewire', 'xmin': '0', 'ymin': '88', 'xmax': '220', 'ymax': '187'}]"
+MS04-20200213-183752_0682.jpg,159.27,dilator,"[{'class': 'dilator', 'xmin': '224', 'ymin': '29', 'xmax': '440', 'ymax': '95'}, {'class': 'guidewire', 'xmin': '0', 'ymin': '93', 'xmax': '226', 'ymax': '187'}]"
+MS04-20200213-183752_0683.jpg,159.61,dilator,"[{'class': 'dilator', 'xmin': '224', 'ymin': '26', 'xmax': '433', 'ymax': '95'}, {'class': 'guidewire', 'xmin': '0', 'ymin': '108', 'xmax': '180', 'ymax': '187'}]"
+MS04-20200213-183752_0684.jpg,159.82,dilator,"[{'class': 'dilator', 'xmin': '332', 'ymin': '38', 'xmax': '523', 'ymax': '66'}, {'class': 'guidewire', 'xmin': '2', 'ymin': '64', 'xmax': '326', 'ymax': '187'}]"
+MS04-20200213-183752_0685.jpg,160.06,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '82', 'xmax': '633', 'ymax': '187'}]"
+MS04-20200213-183752_0686.jpg,160.28,nothing,"[{'class': 'guidewire', 'xmin': '-1', 'ymin': '80', 'xmax': '567', 'ymax': '188'}]"
+MS04-20200213-183752_0687.jpg,160.51,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '106', 'xmax': '372', 'ymax': '220'}]"
+MS04-20200213-183752_0688.jpg,160.71,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '106', 'xmax': '487', 'ymax': '223'}]"
+MS04-20200213-183752_0689.jpg,160.93,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '102', 'xmax': '566', 'ymax': '244'}]"
+MS04-20200213-183752_0690.jpg,161.14,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '102', 'xmax': '403', 'ymax': '241'}]"
+MS04-20200213-183752_0691.jpg,161.37,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '107', 'xmax': '403', 'ymax': '241'}]"
+MS04-20200213-183752_0692.jpg,161.6,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '104', 'xmax': '513', 'ymax': '242'}]"
+MS04-20200213-183752_0693.jpg,161.8,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '109', 'xmax': '442', 'ymax': '266'}]"
+MS04-20200213-183752_0694.jpg,162.01,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '114', 'xmax': '401', 'ymax': '244'}]"
+MS04-20200213-183752_0695.jpg,162.22,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '107', 'xmax': '466', 'ymax': '219'}]"
+MS04-20200213-183752_0696.jpg,162.43,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '107', 'xmax': '496', 'ymax': '252'}]"
+MS04-20200213-183752_0697.jpg,162.66,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '107', 'xmax': '441', 'ymax': '215'}]"
+MS04-20200213-183752_0698.jpg,162.88,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '107', 'xmax': '426', 'ymax': '189'}]"
+MS04-20200213-183752_0699.jpg,163.13,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '109', 'xmax': '508', 'ymax': '259'}]"
+MS04-20200213-183752_0700.jpg,163.33,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '109', 'xmax': '414', 'ymax': '191'}]"
+MS04-20200213-183752_0701.jpg,163.55,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '113', 'xmax': '412', 'ymax': '211'}]"
+MS04-20200213-183752_0702.jpg,163.76,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '107', 'xmax': '472', 'ymax': '231'}]"
+MS04-20200213-183752_0703.jpg,163.99,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '109', 'xmax': '494', 'ymax': '280'}]"
+MS04-20200213-183752_0704.jpg,164.21,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '113', 'xmax': '406', 'ymax': '193'}]"
+MS04-20200213-183752_0705.jpg,164.45,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '113', 'xmax': '446', 'ymax': '217'}, {'class': 'catheter', 'xmin': '486', 'ymin': '146', 'xmax': '594', 'ymax': '303'}]"
+MS04-20200213-183752_0706.jpg,164.66,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '109', 'xmax': '419', 'ymax': '198'}, {'class': 'catheter', 'xmin': '326', 'ymin': '198', 'xmax': '496', 'ymax': '227'}]"
+MS04-20200213-183752_0707.jpg,164.87,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '113', 'xmax': '516', 'ymax': '186'}, {'class': 'catheter', 'xmin': '363', 'ymin': '173', 'xmax': '571', 'ymax': '321'}]"
+MS04-20200213-183752_0708.jpg,165.18,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '112', 'xmax': '483', 'ymax': '186'}, {'class': 'catheter', 'xmin': '434', 'ymin': '160', 'xmax': '631', 'ymax': '336'}]"
+MS04-20200213-183752_0709.jpg,165.4,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '85', 'xmax': '519', 'ymax': '187'}, {'class': 'catheter', 'xmin': '495', 'ymin': '43', 'xmax': '637', 'ymax': '283'}]"
+MS04-20200213-183752_0710.jpg,165.61,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '59', 'xmax': '507', 'ymax': '188'}, {'class': 'catheter', 'xmin': '460', 'ymin': '8', 'xmax': '636', 'ymax': '236'}]"
+MS04-20200213-183752_0711.jpg,165.82,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '54', 'xmax': '507', 'ymax': '188'}, {'class': 'catheter', 'xmin': '511', 'ymin': '3', 'xmax': '617', 'ymax': '284'}]"
+MS04-20200213-183752_0712.jpg,166.03,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '59', 'xmax': '498', 'ymax': '188'}, {'class': 'catheter', 'xmin': '500', 'ymin': '1', 'xmax': '637', 'ymax': '259'}]"
+MS04-20200213-183752_0713.jpg,166.24,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '59', 'xmax': '498', 'ymax': '186'}, {'class': 'catheter', 'xmin': '500', 'ymin': '0', 'xmax': '638', 'ymax': '274'}]"
+MS04-20200213-183752_0714.jpg,166.55,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '63', 'xmax': '497', 'ymax': '188'}, {'class': 'catheter', 'xmin': '506', 'ymin': '0', 'xmax': '634', 'ymax': '244'}]"
+MS04-20200213-183752_0715.jpg,166.77,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '67', 'xmax': '501', 'ymax': '184'}, {'class': 'catheter', 'xmin': '486', 'ymin': '0', 'xmax': '632', 'ymax': '271'}]"
+MS04-20200213-183752_0716.jpg,167.01,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '78', 'xmax': '513', 'ymax': '188'}, {'class': 'catheter', 'xmin': '486', 'ymin': '8', 'xmax': '622', 'ymax': '235'}]"
+MS04-20200213-183752_0717.jpg,167.21,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '-1', 'xmax': '634', 'ymax': '187'}]"
+MS04-20200213-183752_0718.jpg,167.42,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '0', 'xmax': '614', 'ymax': '188'}]"
+MS04-20200213-183752_0719.jpg,167.67,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '2', 'xmax': '619', 'ymax': '189'}]"
+MS04-20200213-183752_0720.jpg,167.87,nothing,"[{'class': 'guidewire', 'xmin': '7', 'ymin': '12', 'xmax': '637', 'ymax': '186'}]"
+MS04-20200213-183752_0721.jpg,168.09,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '11', 'xmax': '637', 'ymax': '189'}]"
+MS04-20200213-183752_0722.jpg,168.31,nothing,"[{'class': 'guidewire', 'xmin': '-1', 'ymin': '18', 'xmax': '637', 'ymax': '189'}]"
+MS04-20200213-183752_0723.jpg,168.61,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '13', 'xmax': '635', 'ymax': '187'}]"
+MS04-20200213-183752_0724.jpg,168.82,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '7', 'xmax': '638', 'ymax': '187'}]"
+MS04-20200213-183752_0725.jpg,169.03,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '7', 'xmax': '638', 'ymax': '186'}]"
+MS04-20200213-183752_0726.jpg,169.26,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '12', 'xmax': '632', 'ymax': '186'}]"
+MS04-20200213-183752_0727.jpg,169.46,nothing,"[{'class': 'guidewire', 'xmin': '5', 'ymin': '9', 'xmax': '638', 'ymax': '186'}]"
+MS04-20200213-183752_0728.jpg,169.7,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '13', 'xmax': '636', 'ymax': '186'}]"
+MS04-20200213-183752_0729.jpg,169.9,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '13', 'xmax': '636', 'ymax': '189'}]"
+MS04-20200213-183752_0730.jpg,170.12,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '13', 'xmax': '637', 'ymax': '189'}]"
+MS04-20200213-183752_0731.jpg,170.33,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '13', 'xmax': '637', 'ymax': '190'}]"
+MS04-20200213-183752_0732.jpg,170.55,nothing,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '16', 'xmax': '636', 'ymax': '190'}]"
+MS04-20200213-183752_0733.jpg,170.77,nothing,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '16', 'xmax': '636', 'ymax': '187'}]"
+MS04-20200213-183752_0734.jpg,170.99,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '18', 'xmax': '636', 'ymax': '188'}]"
+MS04-20200213-183752_0735.jpg,171.2,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '11', 'xmax': '636', 'ymax': '188'}]"
+MS04-20200213-183752_0736.jpg,171.43,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '16', 'xmax': '638', 'ymax': '187'}]"
+MS04-20200213-183752_0737.jpg,171.64,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '25', 'xmax': '638', 'ymax': '188'}]"
+MS04-20200213-183752_0738.jpg,171.91,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '43', 'xmax': '636', 'ymax': '188'}]"
+MS04-20200213-183752_0739.jpg,172.13,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '38', 'xmax': '632', 'ymax': '189'}]"
+MS04-20200213-183752_0740.jpg,172.36,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '31', 'xmax': '638', 'ymax': '190'}]"
+MS04-20200213-183752_0741.jpg,172.59,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '19', 'xmax': '634', 'ymax': '185'}]"
+MS04-20200213-183752_0742.jpg,172.82,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '12', 'xmax': '624', 'ymax': '186'}]"
+MS04-20200213-183752_0743.jpg,173.06,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '11', 'xmax': '539', 'ymax': '185'}]"
+MS04-20200213-183752_0744.jpg,173.27,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '11', 'xmax': '634', 'ymax': '185'}]"
+MS04-20200213-183752_0745.jpg,173.48,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '12', 'xmax': '637', 'ymax': '182'}]"
+MS04-20200213-183752_0746.jpg,173.71,nothing,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '8', 'xmax': '590', 'ymax': '182'}, {'class': 'catheter', 'xmin': '545', 'ymin': '15', 'xmax': '630', 'ymax': '315'}]"
+MS04-20200213-183752_0747.jpg,173.93,nothing,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '8', 'xmax': '590', 'ymax': '185'}]"
+MS04-20200213-183752_0748.jpg,174.14,nothing,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '12', 'xmax': '589', 'ymax': '185'}]"
+MS04-20200213-183752_0749.jpg,174.37,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '18', 'xmax': '571', 'ymax': '184'}, {'class': 'catheter', 'xmin': '561', 'ymin': '25', 'xmax': '638', 'ymax': '319'}]"
+MS04-20200213-183752_0750.jpg,174.58,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '23', 'xmax': '536', 'ymax': '186'}, {'class': 'catheter', 'xmin': '522', 'ymin': '29', 'xmax': '626', 'ymax': '324'}]"
+MS04-20200213-183752_0751.jpg,174.8,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '15', 'xmax': '510', 'ymax': '185'}, {'class': 'catheter', 'xmin': '512', 'ymin': '23', 'xmax': '633', 'ymax': '360'}]"
+MS04-20200213-183752_0752.jpg,175.01,insert_catheter,"[{'class': 'guidewire', 'xmin': '-1', 'ymin': '6', 'xmax': '515', 'ymax': '186'}, {'class': 'catheter', 'xmin': '518', 'ymin': '24', 'xmax': '634', 'ymax': '332'}]"
+MS04-20200213-183752_0753.jpg,175.21,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '28', 'xmax': '455', 'ymax': '185'}, {'class': 'catheter', 'xmin': '475', 'ymin': '23', 'xmax': '603', 'ymax': '321'}]"
+MS04-20200213-183752_0754.jpg,175.42,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '9', 'xmax': '440', 'ymax': '185'}, {'class': 'catheter', 'xmin': '463', 'ymin': '18', 'xmax': '575', 'ymax': '326'}]"
+MS04-20200213-183752_0755.jpg,175.63,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '5', 'xmax': '440', 'ymax': '184'}, {'class': 'catheter', 'xmin': '462', 'ymin': '17', 'xmax': '574', 'ymax': '330'}]"
+MS04-20200213-183752_0756.jpg,175.94,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '4', 'xmax': '206', 'ymax': '184'}, {'class': 'catheter', 'xmin': '472', 'ymin': '11', 'xmax': '568', 'ymax': '306'}]"
+MS04-20200213-183752_0757.jpg,176.15,insert_catheter,"[{'class': 'guidewire', 'xmin': '-1', 'ymin': '-1', 'xmax': '193', 'ymax': '180'}, {'class': 'catheter', 'xmin': '467', 'ymin': '16', 'xmax': '637', 'ymax': '331'}]"
+MS04-20200213-183752_0758.jpg,176.36,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '-1', 'xmax': '190', 'ymax': '180'}, {'class': 'catheter', 'xmin': '463', 'ymin': '23', 'xmax': '637', 'ymax': '331'}]"
+MS04-20200213-183752_0759.jpg,176.59,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '2', 'xmax': '229', 'ymax': '186'}, {'class': 'catheter', 'xmin': '486', 'ymin': '13', 'xmax': '612', 'ymax': '321'}]"
+MS04-20200213-183752_0760.jpg,176.8,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '1', 'xmax': '265', 'ymax': '186'}, {'class': 'catheter', 'xmin': '480', 'ymin': '1', 'xmax': '619', 'ymax': '330'}]"
+MS04-20200213-183752_0761.jpg,177.01,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '2', 'xmax': '294', 'ymax': '182'}, {'class': 'catheter', 'xmin': '467', 'ymin': '13', 'xmax': '635', 'ymax': '326'}]"
+MS04-20200213-183752_0762.jpg,177.23,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '1', 'xmax': '458', 'ymax': '181'}, {'class': 'catheter', 'xmin': '460', 'ymin': '13', 'xmax': '630', 'ymax': '326'}]"
+MS04-20200213-183752_0763.jpg,177.45,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '11', 'xmax': '424', 'ymax': '181'}, {'class': 'catheter', 'xmin': '430', 'ymin': '9', 'xmax': '615', 'ymax': '317'}]"
+MS04-20200213-183752_0764.jpg,177.65,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '19', 'xmax': '358', 'ymax': '181'}, {'class': 'catheter', 'xmin': '390', 'ymin': '12', 'xmax': '609', 'ymax': '299'}]"
+MS04-20200213-183752_0765.jpg,177.86,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '2', 'xmax': '341', 'ymax': '181'}, {'class': 'catheter', 'xmin': '372', 'ymin': '14', 'xmax': '592', 'ymax': '313'}]"
+MS04-20200213-183752_0766.jpg,178.1,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '2', 'xmax': '383', 'ymax': '182'}, {'class': 'catheter', 'xmin': '385', 'ymin': '5', 'xmax': '603', 'ymax': '333'}]"
+MS04-20200213-183752_0767.jpg,178.31,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '19', 'xmax': '383', 'ymax': '181'}, {'class': 'catheter', 'xmin': '386', 'ymin': '14', 'xmax': '628', 'ymax': '312'}]"
+MS04-20200213-183752_0768.jpg,178.52,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '11', 'xmax': '373', 'ymax': '181'}, {'class': 'catheter', 'xmin': '375', 'ymin': '3', 'xmax': '631', 'ymax': '320'}]"
+MS04-20200213-183752_0769.jpg,178.83,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '23', 'xmax': '372', 'ymax': '180'}, {'class': 'catheter', 'xmin': '375', 'ymin': '12', 'xmax': '636', 'ymax': '380'}]"
+MS04-20200213-183752_0770.jpg,179.14,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '46', 'xmax': '293', 'ymax': '180'}, {'class': 'catheter', 'xmin': '326', 'ymin': '25', 'xmax': '604', 'ymax': '313'}]"
+MS04-20200213-183752_0771.jpg,179.36,insert_catheter,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '39', 'xmax': '281', 'ymax': '179'}, {'class': 'catheter', 'xmin': '313', 'ymin': '25', 'xmax': '586', 'ymax': '317'}]"
+MS04-20200213-183752_0772.jpg,179.6,insert_catheter,"[{'class': 'guidewire', 'xmin': '4', 'ymin': '39', 'xmax': '301', 'ymax': '179'}, {'class': 'catheter', 'xmin': '304', 'ymin': '28', 'xmax': '628', 'ymax': '363'}]"
+MS04-20200213-183752_0773.jpg,179.82,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '44', 'xmax': '293', 'ymax': '186'}, {'class': 'catheter', 'xmin': '301', 'ymin': '27', 'xmax': '577', 'ymax': '311'}]"
+MS04-20200213-183752_0774.jpg,180.08,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '57', 'xmax': '226', 'ymax': '185'}, {'class': 'catheter', 'xmin': '239', 'ymin': '26', 'xmax': '530', 'ymax': '310'}]"
+MS04-20200213-183752_0775.jpg,180.31,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '64', 'xmax': '182', 'ymax': '180'}, {'class': 'catheter', 'xmin': '222', 'ymin': '29', 'xmax': '539', 'ymax': '309'}]"
+MS04-20200213-183752_0776.jpg,180.55,insert_catheter,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '49', 'xmax': '193', 'ymax': '181'}, {'class': 'catheter', 'xmin': '217', 'ymin': '29', 'xmax': '499', 'ymax': '296'}]"
+MS04-20200213-183752_0777.jpg,180.79,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '31', 'xmax': '194', 'ymax': '181'}, {'class': 'catheter', 'xmin': '195', 'ymin': '22', 'xmax': '499', 'ymax': '274'}]"
+MS04-20200213-183752_0778.jpg,180.99,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '37', 'xmax': '196', 'ymax': '181'}, {'class': 'catheter', 'xmin': '197', 'ymin': '13', 'xmax': '495', 'ymax': '275'}]"
+MS04-20200213-183752_0779.jpg,181.32,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '37', 'xmax': '196', 'ymax': '182'}, {'class': 'catheter', 'xmin': '195', 'ymin': '9', 'xmax': '510', 'ymax': '260'}]"
+MS04-20200213-183752_0780.jpg,181.52,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '32', 'xmax': '193', 'ymax': '183'}, {'class': 'catheter', 'xmin': '193', 'ymin': '2', 'xmax': '504', 'ymax': '267'}]"
+MS04-20200213-183752_0781.jpg,181.76,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '32', 'xmax': '185', 'ymax': '181'}, {'class': 'catheter', 'xmin': '188', 'ymin': '14', 'xmax': '490', 'ymax': '246'}]"
+MS04-20200213-183752_0782.jpg,182.0,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '29', 'xmax': '189', 'ymax': '181'}, {'class': 'catheter', 'xmin': '190', 'ymin': '6', 'xmax': '454', 'ymax': '220'}]"
+MS04-20200213-183752_0783.jpg,182.21,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '37', 'xmax': '199', 'ymax': '185'}, {'class': 'catheter', 'xmin': '201', 'ymin': '13', 'xmax': '487', 'ymax': '187'}]"
+MS04-20200213-183752_0784.jpg,182.42,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '76', 'xmax': '162', 'ymax': '181'}, {'class': 'catheter', 'xmin': '163', 'ymin': '22', 'xmax': '485', 'ymax': '193'}]"
+MS04-20200213-183752_0785.jpg,182.68,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '108', 'xmax': '113', 'ymax': '185'}, {'class': 'catheter', 'xmin': '111', 'ymin': '56', 'xmax': '451', 'ymax': '229'}]"
+MS04-20200213-183752_0786.jpg,182.89,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '138', 'xmax': '57', 'ymax': '185'}, {'class': 'catheter', 'xmin': '58', 'ymin': '71', 'xmax': '478', 'ymax': '258'}]"
+MS04-20200213-183752_0787.jpg,183.11,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '145', 'xmax': '47', 'ymax': '182'}, {'class': 'catheter', 'xmin': '49', 'ymin': '63', 'xmax': '446', 'ymax': '246'}]"
+MS04-20200213-183752_0788.jpg,183.33,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '141', 'xmax': '54', 'ymax': '182'}, {'class': 'catheter', 'xmin': '55', 'ymin': '60', 'xmax': '456', 'ymax': '211'}]"
+MS04-20200213-183752_0789.jpg,183.54,insert_catheter,"[{'class': 'guidewire', 'xmin': '3', 'ymin': '141', 'xmax': '60', 'ymax': '184'}, {'class': 'catheter', 'xmin': '57', 'ymin': '69', 'xmax': '451', 'ymax': '266'}]"
+MS04-20200213-183752_0790.jpg,183.75,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '144', 'xmax': '60', 'ymax': '184'}, {'class': 'catheter', 'xmin': '60', 'ymin': '70', 'xmax': '435', 'ymax': '259'}]"
+MS04-20200213-183752_0791.jpg,183.96,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '144', 'xmax': '60', 'ymax': '185'}, {'class': 'catheter', 'xmin': '60', 'ymin': '70', 'xmax': '410', 'ymax': '219'}]"
+MS04-20200213-183752_0792.jpg,184.29,insert_catheter,"[{'class': 'guidewire', 'xmin': '2', 'ymin': '146', 'xmax': '62', 'ymax': '185'}, {'class': 'catheter', 'xmin': '62', 'ymin': '75', 'xmax': '426', 'ymax': '234'}]"
+MS04-20200213-183752_0793.jpg,184.54,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '146', 'xmax': '62', 'ymax': '186'}, {'class': 'catheter', 'xmin': '63', 'ymin': '77', 'xmax': '448', 'ymax': '223'}]"
+MS04-20200213-183752_0794.jpg,184.77,insert_catheter,"[{'class': 'guidewire', 'xmin': '0', 'ymin': '141', 'xmax': '61', 'ymax': '186'}, {'class': 'catheter', 'xmin': '59', 'ymin': '4', 'xmax': '442', 'ymax': '190'}]"
+MS04-20200213-183752_0795.jpg,185.0,insert_catheter,"[{'class': 'guidewire', 'xmin': '1', 'ymin': '143', 'xmax': '61', 'ymax': '186'}, {'class': 'catheter', 'xmin': '59', 'ymin': '75', 'xmax': '411', 'ymax': '218'}]"
+MS04-20200213-183752_0796.jpg,185.32,insert_catheter,"[{'class': 'catheter', 'xmin': '19', 'ymin': '7', 'xmax': '470', 'ymax': '174'}]"
+MS04-20200213-183752_0797.jpg,185.53,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '3', 'xmax': '460', 'ymax': '220'}]"
+MS04-20200213-183752_0798.jpg,185.78,insert_catheter,"[{'class': 'catheter', 'xmin': '3', 'ymin': '0', 'xmax': '461', 'ymax': '196'}]"
+MS04-20200213-183752_0799.jpg,185.99,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '123', 'xmax': '403', 'ymax': '228'}]"
+MS04-20200213-183752_0800.jpg,186.21,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '127', 'xmax': '407', 'ymax': '228'}]"
+MS04-20200213-183752_0801.jpg,186.42,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '23', 'xmax': '452', 'ymax': '186'}]"
+MS04-20200213-183752_0802.jpg,186.64,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '141', 'xmax': '414', 'ymax': '263'}]"
+MS04-20200213-183752_0803.jpg,186.86,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '145', 'xmax': '423', 'ymax': '254'}]"
+MS04-20200213-183752_0804.jpg,187.07,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '139', 'xmax': '379', 'ymax': '217'}]"
+MS04-20200213-183752_0805.jpg,187.27,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '158', 'xmax': '387', 'ymax': '230'}]"
+MS04-20200213-183752_0806.jpg,187.58,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '159', 'xmax': '383', 'ymax': '242'}]"
+MS04-20200213-183752_0807.jpg,187.79,insert_catheter,"[{'class': 'catheter', 'xmin': '362', 'ymin': '184', 'xmax': '390', 'ymax': '228'}]"
+MS04-20200213-183752_0808.jpg,188.0,insert_catheter,"[{'class': 'catheter', 'xmin': '358', 'ymin': '187', 'xmax': '390', 'ymax': '223'}]"
+MS04-20200213-183752_0809.jpg,188.23,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '146', 'xmax': '378', 'ymax': '257'}]"
+MS04-20200213-183752_0810.jpg,188.46,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '130', 'xmax': '382', 'ymax': '259'}]"
+MS04-20200213-183752_0811.jpg,188.67,insert_catheter,"[{'class': 'catheter', 'xmin': '-1', 'ymin': '130', 'xmax': '377', 'ymax': '265'}]"
+MS04-20200213-183752_0812.jpg,188.88,insert_catheter,"[{'class': 'catheter', 'xmin': '-1', 'ymin': '156', 'xmax': '387', 'ymax': '251'}]"
+MS04-20200213-183752_0813.jpg,189.09,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '156', 'xmax': '387', 'ymax': '250'}]"
+MS04-20200213-183752_0814.jpg,189.41,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '139', 'xmax': '373', 'ymax': '286'}]"
+MS04-20200213-183752_0815.jpg,189.62,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '153', 'xmax': '373', 'ymax': '279'}]"
+MS04-20200213-183752_0816.jpg,189.85,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '165', 'xmax': '375', 'ymax': '278'}]"
+MS04-20200213-183752_0817.jpg,190.06,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '140', 'xmax': '361', 'ymax': '287'}]"
+MS04-20200213-183752_0818.jpg,190.32,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '171', 'xmax': '356', 'ymax': '277'}]"
+MS04-20200213-183752_0819.jpg,190.54,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '150', 'xmax': '363', 'ymax': '328'}]"
+MS04-20200213-183752_0820.jpg,190.79,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '127', 'xmax': '276', 'ymax': '370'}]"
+MS04-20200213-183752_0821.jpg,191.01,insert_catheter,"[{'class': 'catheter', 'xmin': '-1', 'ymin': '147', 'xmax': '295', 'ymax': '317'}]"
+MS04-20200213-183752_0822.jpg,191.33,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '184', 'xmax': '281', 'ymax': '313'}]"
+MS04-20200213-183752_0823.jpg,191.54,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '182', 'xmax': '272', 'ymax': '322'}]"
+MS04-20200213-183752_0824.jpg,191.76,insert_catheter,"[{'class': 'catheter', 'xmin': '-1', 'ymin': '175', 'xmax': '281', 'ymax': '315'}]"
+MS04-20200213-183752_0825.jpg,191.99,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '172', 'xmax': '281', 'ymax': '319'}]"
+MS04-20200213-183752_0826.jpg,192.21,insert_catheter,"[{'class': 'catheter', 'xmin': '1', 'ymin': '172', 'xmax': '281', 'ymax': '319'}]"
+MS04-20200213-183752_0827.jpg,192.42,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '171', 'xmax': '283', 'ymax': '317'}]"
+MS04-20200213-183752_0828.jpg,192.63,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '170', 'xmax': '283', 'ymax': '317'}]"
+MS04-20200213-183752_0829.jpg,192.85,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '170', 'xmax': '271', 'ymax': '323'}]"
+MS04-20200213-183752_0830.jpg,193.06,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '148', 'xmax': '259', 'ymax': '343'}]"
+MS04-20200213-183752_0831.jpg,193.4,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '141', 'xmax': '281', 'ymax': '363'}]"
+MS04-20200213-183752_0832.jpg,193.61,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '143', 'xmax': '281', 'ymax': '364'}]"
+MS04-20200213-183752_0833.jpg,193.83,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '143', 'xmax': '284', 'ymax': '364'}]"
+MS04-20200213-183752_0834.jpg,194.04,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '142', 'xmax': '284', 'ymax': '364'}]"
+MS04-20200213-183752_0835.jpg,194.25,insert_catheter,"[{'class': 'catheter', 'xmin': '0', 'ymin': '142', 'xmax': '284', 'ymax': '366'}]"
+MS04-20200213-183752_0836.jpg,194.5,remove_guidewire,"[{'class': 'catheter', 'xmin': '1', 'ymin': '142', 'xmax': '287', 'ymax': '363'}]"
+MS04-20200213-183752_0837.jpg,194.71,remove_guidewire,"[{'class': 'catheter', 'xmin': '1', 'ymin': '144', 'xmax': '279', 'ymax': '365'}, {'class': 'guidewire', 'xmin': '117', 'ymin': '0', 'xmax': '569', 'ymax': '333'}]"
+MS04-20200213-183752_0838.jpg,194.93,remove_guidewire,"[{'class': 'catheter', 'xmin': '1', 'ymin': '144', 'xmax': '287', 'ymax': '365'}, {'class': 'guidewire', 'xmin': '107', 'ymin': '0', 'xmax': '603', 'ymax': '398'}]"
+MS04-20200213-183752_0839.jpg,195.14,remove_guidewire,"[{'class': 'catheter', 'xmin': '2', 'ymin': '144', 'xmax': '285', 'ymax': '359'}, {'class': 'guidewire', 'xmin': '30', 'ymin': '0', 'xmax': '628', 'ymax': '476'}]"
+MS04-20200213-183752_0840.jpg,195.35,remove_guidewire,"[{'class': 'catheter', 'xmin': '0', 'ymin': '147', 'xmax': '284', 'ymax': '360'}, {'class': 'guidewire', 'xmin': '20', 'ymin': '77', 'xmax': '604', 'ymax': '469'}]"
+MS04-20200213-183752_0841.jpg,195.81,remove_guidewire,"[{'class': 'catheter', 'xmin': '1', 'ymin': '157', 'xmax': '229', 'ymax': '359'}, {'class': 'guidewire', 'xmin': '2', 'ymin': '137', 'xmax': '512', 'ymax': '476'}]"
+MS04-20200213-183752_0842.jpg,196.03,remove_guidewire,"[{'class': 'catheter', 'xmin': '0', 'ymin': '158', 'xmax': '230', 'ymax': '360'}, {'class': 'guidewire', 'xmin': '4', 'ymin': '137', 'xmax': '518', 'ymax': '475'}]"
+MS04-20200213-183752_0843.jpg,196.24,remove_guidewire,"[{'class': 'catheter', 'xmin': '0', 'ymin': '149', 'xmax': '285', 'ymax': '363'}, {'class': 'guidewire', 'xmin': '1', 'ymin': '67', 'xmax': '523', 'ymax': '412'}]"
+MS04-20200213-183752_0844.jpg,196.45,remove_guidewire,"[{'class': 'catheter', 'xmin': '1', 'ymin': '146', 'xmax': '285', 'ymax': '363'}, {'class': 'guidewire', 'xmin': '424', 'ymin': '1', 'xmax': '639', 'ymax': '175'}]"
+MS04-20200213-183752_0845.jpg,196.67,nothing,"[{'class': 'catheter', 'xmin': '1', 'ymin': '145', 'xmax': '287', 'ymax': '360'}, {'class': 'guidewire', 'xmin': '397', 'ymin': '1', 'xmax': '637', 'ymax': '328'}]"
+MS04-20200213-183752_0846.jpg,196.88,nothing,"[{'class': 'catheter', 'xmin': '2', 'ymin': '148', 'xmax': '284', 'ymax': '360'}]"
+MS04-20200213-183752_0847.jpg,197.09,nothing,"[{'class': 'catheter', 'xmin': '3', 'ymin': '142', 'xmax': '283', 'ymax': '364'}]"
+MS04-20200213-183752_0848.jpg,197.3,nothing,"[{'class': 'catheter', 'xmin': '0', 'ymin': '143', 'xmax': '283', 'ymax': '363'}]"
+MS04-20200213-183752_0849.jpg,197.51,nothing,"[{'class': 'catheter', 'xmin': '2', 'ymin': '141', 'xmax': '283', 'ymax': '364'}]"
+MS04-20200213-183752_0850.jpg,197.73,nothing,"[{'class': 'catheter', 'xmin': '1', 'ymin': '147', 'xmax': '285', 'ymax': '362'}]"
+MS04-20200213-183752_0851.jpg,197.95,nothing,"[{'class': 'catheter', 'xmin': '3', 'ymin': '145', 'xmax': '285', 'ymax': '362'}]"
+MS04-20200213-183752_0852.jpg,198.15,nothing,"[{'class': 'catheter', 'xmin': '1', 'ymin': '146', 'xmax': '279', 'ymax': '366'}]"
